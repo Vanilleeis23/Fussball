@@ -1,9 +1,12 @@
 ==================================================
  VERKAUF AN DEN MARKT (VERLAUF)
- REFERENZ: Van den Bosch (2026-11-09 21:43:08) [Transactionen.txt]
+ REFERENZ: Schäfer (2026-11-09 20:20:03) [Transactionen.txt]
 ==================================================
 
 --- 10 Spieler davor (historisch) ---
+  2026-11-08 22:14:13 | Onyeka
+  2026-11-08 23:06:35 | Abraha
+  2026-11-08 23:07:03 | Schallenberg
   2026-11-09 15:40:14 | Tanaka
   2026-11-09 17:29:54 | Neuhaus
   2026-11-09 20:18:57 | Dahmen
@@ -11,11 +14,11 @@
   2026-11-09 20:19:13 | Curda
   2026-11-09 20:19:55 | Dōan
   2026-11-09 20:19:59 | Hložek
-  2026-11-09 20:20:03 | Schäfer
-  2026-11-09 20:20:14 | El-Faouzi
-  2026-11-09 20:20:40 | Estève
 
 --- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
+  2026-11-09 20:20:14 | El-Faouzi <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
+  2026-11-09 20:20:40 | Estève <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
+  2026-11-09 21:43:08 | Van den Bosch <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
   2026-11-10 18:46:22 | Katic
   2026-11-10 23:05:57 | Karius
   2026-11-11 11:10:36 | Bülter
@@ -23,9 +26,6 @@
   2026-11-13 07:46:50 | Fleck
   2026-11-13 07:46:53 | Güther
   2026-11-13 09:03:25 | Sander
-  2026-11-13 15:32:20 | Otávio
-  2026-11-13 21:48:43 | Matanović
-  2026-11-14 00:04:37 | Laimer
 
 
-=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Machino' nicht in ÜberMarktGelaufen.txt gefunden. ===
+=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Nakuzola' nicht in ÜberMarktGelaufen.txt gefunden. ===
