@@ -1,24 +1,25 @@
-Tanaka | 5,089,592 € | Market | 2026-11-29 09:54:09
-Hložek | 8,406,803 € | Market | 2026-11-29 10:36:24
-Saibari | 9,377,239 € | Market | 2026-11-29 18:31:35
-Baum | 5,836,511 € | Market | 2026-11-29 19:24:23
-Estève | 5,145,909 € | Market | 2026-11-29 19:40:52
-Nakuzola | 500,000 € | Market | 2026-11-29 20:56:45
-Curda | 10,908,930 € | Market | 2026-11-29 21:52:22
-Machino | 5,599,644 € | Market | 2026-11-29 21:59:12
-Dahmen | 13,371,549 € | Market | 2026-11-29 23:04:25
-Klostermann | 500,000 € | Market | 2026-11-29 23:06:08
-Klaus | 500,000 € | Market | 2026-11-30 01:20:31
-Remberg | 500,000 € | Market | 2026-11-30 01:55:15
-Dina Ebimbe | 3,735,815 € | Market | 2026-11-30 03:34:16
-Schubert | 500,000 € | Market | 2026-11-30 03:45:25
-El-Faouzi | 7,288,852 € | Market | 2026-11-30 04:39:38
-Schäfer | 5,784,816 € | Market | 2026-11-30 05:13:16
-Behrens | 13,504,760 € | Market | 2026-11-30 08:36:23
-Van den Bosch | 4,126,084 € | Market | 2026-11-30 09:01:23
-Funk | 500,000 € | Market | 2026-11-30 11:22:17
-Neuer | 2,939,911 € | Market | 2026-11-30 17:24:33
-Martel | 1,294,412 € | Market | 2026-12-01 02:50:40
+Tanaka | 5,089,592 € | Market | 2026-11-29 09:54:06
+Hložek | 8,406,803 € | Market | 2026-11-29 10:36:21
+Saibari | 9,377,239 € | Market | 2026-11-29 18:31:32
+Baum | 5,836,511 € | Market | 2026-11-29 19:24:20
+Estève | 5,145,909 € | Market | 2026-11-29 19:40:49
+Nakuzola | 500,000 € | Market | 2026-11-29 20:56:42
+Curda | 10,908,930 € | Market | 2026-11-29 21:52:19
+Machino | 5,599,644 € | Market | 2026-11-29 21:59:09
+Dahmen | 13,371,549 € | Market | 2026-11-29 23:04:22
+Klostermann | 500,000 € | Market | 2026-11-29 23:06:05
+Klaus | 500,000 € | Market | 2026-11-30 01:20:28
+Remberg | 500,000 € | Market | 2026-11-30 01:55:12
+Dina Ebimbe | 3,735,815 € | Market | 2026-11-30 03:34:13
+Schubert | 500,000 € | Market | 2026-11-30 03:45:22
+El-Faouzi | 7,288,852 € | Market | 2026-11-30 04:39:35
+Schäfer | 5,784,816 € | Market | 2026-11-30 05:13:13
+Behrens | 13,504,760 € | Market | 2026-11-30 08:36:20
+Van den Bosch | 4,126,084 € | Market | 2026-11-30 09:01:20
+Funk | 500,000 € | Market | 2026-11-30 11:22:14
+Neuer | 2,939,911 € | Market | 2026-11-30 17:24:30
+Schallenberg | 500,000 € | Market | 2026-11-30 21:29:40
+Martel | 1,294,412 € | Market | 2026-12-01 02:50:37
 Friedrich | 4,479,182 € | Joel | Kein Ablaufdatum
 Neuhaus | 7,644,110 € | Robinho | Kein Ablaufdatum
 Makengo | 19,551,442 € | CoachLeisi | Kein Ablaufdatum

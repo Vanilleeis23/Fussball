@@ -28,4 +28,4 @@
   2026-11-13 09:03:25 | Sander
 
 
-=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Nakuzola' nicht in ÜberMarktGelaufen.txt gefunden. ===
+=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Schallenberg' nicht in ÜberMarktGelaufen.txt gefunden. ===
