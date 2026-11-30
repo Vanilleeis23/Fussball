@@ -1,10 +1,9 @@
 ==================================================
  VERKAUF AN DEN MARKT (VERLAUF)
- REFERENZ: Karius (2026-11-10 23:05:57) [Transactionen.txt]
+ REFERENZ: Bülter (2026-11-11 11:10:36) [Transactionen.txt]
 ==================================================
 
 --- 10 Spieler davor (historisch) ---
-  2026-11-09 20:18:57 | Dahmen
   2026-11-09 20:19:04 | Behrens
   2026-11-09 20:19:13 | Curda
   2026-11-09 20:19:55 | Dōan
@@ -14,9 +13,9 @@
   2026-11-09 20:20:40 | Estève
   2026-11-09 21:43:08 | Van den Bosch
   2026-11-10 18:46:22 | Katic
+  2026-11-10 23:05:57 | Karius
 
 --- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
-  2026-11-11 11:10:36 | Bülter
   2026-11-12 15:37:05 | Moffi
   2026-11-13 07:46:50 | Fleck
   2026-11-13 07:46:53 | Güther
@@ -26,6 +25,7 @@
   2026-11-14 00:04:37 | Laimer
   2026-11-14 07:45:27 | Aséko
   2026-11-14 13:29:56 | Kramarić
+  2026-11-14 17:18:16 | Stergiou
 
 
-=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Ullrich' nicht in ÜberMarktGelaufen.txt gefunden. ===
+=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Lemke' nicht in ÜberMarktGelaufen.txt gefunden. ===
