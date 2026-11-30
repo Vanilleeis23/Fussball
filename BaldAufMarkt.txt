@@ -1,59 +1,31 @@
 ==================================================
  VERKAUF AN DEN MARKT (VERLAUF)
- REFERENZ: Dōan (2026-11-09 20:19:55) [Transactionen.txt]
+ REFERENZ: Karius (2026-11-10 23:05:57) [Transactionen.txt]
 ==================================================
 
 --- 10 Spieler davor (historisch) ---
-  2026-11-07 23:25:58 | Götze
-  2026-11-08 19:13:05 | Becker
-  2026-11-08 22:14:13 | Onyeka
-  2026-11-08 23:06:35 | Abraha
-  2026-11-08 23:07:03 | Schallenberg
-  2026-11-09 15:40:14 | Tanaka
-  2026-11-09 17:29:54 | Neuhaus
   2026-11-09 20:18:57 | Dahmen
   2026-11-09 20:19:04 | Behrens
   2026-11-09 20:19:13 | Curda
+  2026-11-09 20:19:55 | Dōan
+  2026-11-09 20:19:59 | Hložek
+  2026-11-09 20:20:03 | Schäfer
+  2026-11-09 20:20:14 | El-Faouzi
+  2026-11-09 20:20:40 | Estève
+  2026-11-09 21:43:08 | Van den Bosch
+  2026-11-10 18:46:22 | Katic
 
 --- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
-  2026-11-09 20:19:59 | Hložek <-- SKIP (KÜRZLICH GEKAUFT)
-  2026-11-09 20:20:03 | Schäfer <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
-  2026-11-09 20:20:14 | El-Faouzi <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
-  2026-11-09 20:20:40 | Estève <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
-  2026-11-09 21:43:08 | Van den Bosch <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
-  2026-11-10 18:46:22 | Katic
-  2026-11-10 23:05:57 | Karius
   2026-11-11 11:10:36 | Bülter
   2026-11-12 15:37:05 | Moffi
   2026-11-13 07:46:50 | Fleck
+  2026-11-13 07:46:53 | Güther
+  2026-11-13 09:03:25 | Sander
+  2026-11-13 15:32:20 | Otávio
+  2026-11-13 21:48:43 | Matanović
+  2026-11-14 00:04:37 | Laimer
+  2026-11-14 07:45:27 | Aséko
+  2026-11-14 13:29:56 | Kramarić
 
 
-==================================================
- ÜBER DEN MARKT GELAUFEN (VERLAUF)
- REFERENZ: Millgramm (2026-11-29 10:34:27) [ÜberMarktGelaufen.txt]
-==================================================
-
---- 10 Spieler davor (historisch) ---
-  2026-09-04 20:56:18 | Capaldo
-  2026-09-05 18:04:22 | Badé
-  2026-09-06 00:57:18 | Backhaus
-  2026-09-06 00:57:18 | Rothe
-  2026-09-06 00:57:18 | Santos
-  2026-09-06 07:56:39 | Sticker
-  2026-09-06 19:02:10 | Culbreath
-  2026-09-06 19:02:10 | Siebeking
-  2026-09-07 06:39:02 | Meyer
-  2026-09-07 06:39:02 | Sebulonsen
-
---- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
-  2026-09-07 16:43:46 | Diks
-  2026-09-07 18:26:40 | Aebischer
-  2026-09-07 18:26:40 | Knauff <-- SKIP (KÜRZLICH GEKAUFT)
-  2026-09-07 18:26:40 | Wójcik
-  2026-09-07 22:33:44 | Diaby
-  2026-09-08 05:12:32 | Heskey
-  2026-09-08 05:12:32 | Klaus <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
-  2026-09-08 11:40:20 | Darvich <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
-  2026-09-08 16:31:35 | Adeline
-  2026-09-08 16:31:35 | Grifo
-
+=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Ullrich' nicht in ÜberMarktGelaufen.txt gefunden. ===
