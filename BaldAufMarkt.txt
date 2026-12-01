@@ -1,59 +1,31 @@
 ==================================================
  VERKAUF AN DEN MARKT (VERLAUF)
- REFERENZ: Laimer (2026-11-14 00:04:37) [Transactionen.txt]
+ REFERENZ: Suzuki (2026-11-14 19:23:38) [Transactionen.txt]
 ==================================================
 
 --- 10 Spieler davor (historisch) ---
-  2026-11-09 21:43:08 | Van den Bosch
-  2026-11-10 18:46:22 | Katic
-  2026-11-10 23:05:57 | Karius
-  2026-11-11 11:10:36 | Bülter
-  2026-11-12 15:37:05 | Moffi
   2026-11-13 07:46:50 | Fleck
   2026-11-13 07:46:53 | Güther
   2026-11-13 09:03:25 | Sander
   2026-11-13 15:32:20 | Otávio
   2026-11-13 21:48:43 | Matanović
-
---- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
-  2026-11-14 07:45:27 | Aséko <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
+  2026-11-14 00:04:37 | Laimer
+  2026-11-14 07:45:27 | Aséko
   2026-11-14 13:29:56 | Kramarić
   2026-11-14 17:18:16 | Stergiou
   2026-11-14 18:14:50 | Minjae
-  2026-11-14 19:23:38 | Suzuki
+
+--- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
   2026-11-14 22:48:23 | Davies
   2026-11-15 17:31:42 | Obermair
   2026-11-15 18:11:50 | Ebnoutalib
   2026-11-15 18:19:48 | Sambi Lokonga
   2026-11-15 21:06:30 | Onyedika
+  2026-11-15 21:07:31 | Sebulonsen
+  2026-11-15 22:30:21 | Henrichs
+  2026-11-16 16:58:14 | Arthur
+  2026-11-16 22:00:26 | Uzun
+  2026-11-16 22:02:51 | Fernández
 
 
-==================================================
- ÜBER DEN MARKT GELAUFEN (VERLAUF)
- REFERENZ: Laimer (2026-11-30 22:21:38) [ÜberMarktGelaufen.txt]
-==================================================
-
---- 10 Spieler davor (historisch) ---
-  2026-10-10 09:05:18 | Eichhorn
-  2026-10-11 10:48:18 | Kobel
-  2026-10-11 17:39:16 | Urbig
-  2026-10-12 02:31:23 | Sakar
-  2026-10-12 09:13:22 | Schubert
-  2026-10-12 19:52:59 | Konstantelias
-  2026-10-13 02:38:13 | Džeko
-  2026-10-13 09:41:38 | Stanišić
-  2026-10-14 22:40:55 | Badé
-  2026-10-15 01:54:27 | Gray
-
---- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
-  2026-10-16 00:15:25 | Wisbereit <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
-  2026-10-16 19:23:01 | Darvich <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
-  2026-10-17 06:23:11 | Schmahl <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
-  2026-10-17 10:44:44 | Meyer <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
-  2026-10-18 03:01:08 | Baumgartner
-  2026-10-18 03:01:08 | Klaus <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
-  2026-10-18 13:02:11 | Santos <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
-  2026-10-19 03:16:47 | Schlager <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
-  2026-10-19 17:35:02 | Njinmah
-  2026-10-20 02:18:51 | Waldschmidt
-
+=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Suzuki' nicht in ÜberMarktGelaufen.txt gefunden. ===
