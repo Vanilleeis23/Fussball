@@ -1,13 +1,3 @@
-Ribeiro | 1,006,938 € | Market | 2026-12-01 00:07:25
-Moffi | 3,419,505 € | Market | 2026-12-01 01:45:15
-Lerma | 500,000 € | Market | 2026-12-01 02:00:47
-Futkeu | 3,536,574 € | Market | 2026-12-01 02:08:11
-Lidberg | 688,355 € | Market | 2026-12-01 02:18:42
-Martel | 1,234,974 € | Market | 2026-12-01 02:50:37
-Ullrich | 2,048,960 € | Market | 2026-12-01 04:41:15
-Sander | 6,251,475 € | Market | 2026-12-01 07:21:11
-Millgramm | 500,000 € | Market | 2026-12-01 07:52:27
-Jung | 500,000 € | Market | 2026-12-01 08:08:25
 Bülter | 4,854,153 € | Market | 2026-12-01 10:13:23
 Boey | 4,105,808 € | Market | 2026-12-01 12:16:21
 Aséko | 5,826,650 € | Market | 2026-12-01 13:27:01
@@ -16,17 +6,23 @@ Katic | 13,903,011 € | Market | 2026-12-01 14:22:17
 Yilmaz | 500,000 € | Market | 2026-12-01 18:30:21
 Fellhauer | 9,997,813 € | Market | 2026-12-01 19:02:32
 Gregoritsch | 18,670,564 € | Market | 2026-12-01 19:54:11
+Matanović | 27,899,850 € | Market | 2026-12-01 20:24:37
 Kosugi | 5,096,902 € | Market | 2026-12-01 21:38:14
 Goto | 3,944,054 € | Market | 2026-12-02 02:24:29
 Lemke | 705,217 € | Market | 2026-12-02 03:33:21
+Jeltsch | 9,005,586 € | Market | 2026-12-02 03:44:32
+Jeong | 1,346,842 € | Market | 2026-12-02 04:52:42
+Suzuki | 21,081,377 € | Market | 2026-12-02 06:09:35
+Köbbing | 500,000 € | Market | 2026-12-02 06:57:38
+Koné | 1,211,916 € | Market | 2026-12-02 09:06:37
 Laimer | 23,822,029 € | Market | 2026-12-02 14:23:38
+Heskey | 500,000 € | Market | 2026-12-03 03:44:37
 Gyamerah | 3,643,379 € | CoachLeisi | Kein Ablaufdatum
 Friedrich | 4,347,105 € | Joel | Kein Ablaufdatum
 Wolf | 7,131,169 € | CoachLeisi | Kein Ablaufdatum
 Posch | 9,188,546 € | Timo Kramer  | Kein Ablaufdatum
 Neuhaus | 8,282,221 € | Robinho | Kein Ablaufdatum
 Baack | 3,286,324 € | Robinho | Kein Ablaufdatum
-Lemperle | 11,141,737 € | Sascha187 | Kein Ablaufdatum
 Ljubičić | 5,357,659 € | Robinho | Kein Ablaufdatum
 Caci | 17,726,931 € | Sascha187 | Kein Ablaufdatum
 Hložek | 8,651,380 € | Timo Kramer  | Kein Ablaufdatum
