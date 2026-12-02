@@ -1,31 +1,31 @@
 ==================================================
  VERKAUF AN DEN MARKT (VERLAUF)
- REFERENZ: Davies (2026-11-14 22:48:23) [Transactionen.txt]
+ REFERENZ: Arthur (2026-11-16 16:58:14) [Transactionen.txt]
 ==================================================
 
 --- 10 Spieler davor (historisch) ---
-  2026-11-13 07:46:53 | Güther
-  2026-11-13 09:03:25 | Sander
-  2026-11-13 15:32:20 | Otávio
-  2026-11-13 21:48:43 | Matanović
-  2026-11-14 00:04:37 | Laimer
-  2026-11-14 07:45:27 | Aséko
-  2026-11-14 13:29:56 | Kramarić
   2026-11-14 17:18:16 | Stergiou
   2026-11-14 18:14:50 | Minjae
   2026-11-14 19:23:38 | Suzuki
-
---- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
+  2026-11-14 22:48:23 | Davies
   2026-11-15 17:31:42 | Obermair
   2026-11-15 18:11:50 | Ebnoutalib
   2026-11-15 18:19:48 | Sambi Lokonga
   2026-11-15 21:06:30 | Onyedika
   2026-11-15 21:07:31 | Sebulonsen
   2026-11-15 22:30:21 | Henrichs
-  2026-11-16 16:58:14 | Arthur
+
+--- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
   2026-11-16 22:00:26 | Uzun
   2026-11-16 22:02:51 | Fernández
   2026-11-16 23:10:27 | Batz
+  2026-11-17 00:01:46 | Ilicevic
+  2026-11-17 06:02:39 | Okon-Engstler
+  2026-11-17 20:29:46 | Tillman
+  2026-11-17 23:23:32 | Ayhan
+  2026-11-17 23:25:15 | Inácio
+  2026-11-17 23:34:53 | Hack
+  2026-11-18 17:23:35 | Mohya
 
 
-=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Davies' nicht in ÜberMarktGelaufen.txt gefunden. ===
+=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Vidović' nicht in ÜberMarktGelaufen.txt gefunden. ===
