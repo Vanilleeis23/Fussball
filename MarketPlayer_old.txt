@@ -1,39 +1,42 @@
-Aséko | 5,826,650 € | Market | 2026-12-01 13:27:01
-Eggestein | 23,725,195 € | Market | 2026-12-01 14:00:21
-Katic | 13,903,011 € | Market | 2026-12-01 14:22:17
-Yilmaz | 500,000 € | Market | 2026-12-01 18:30:21
-Fellhauer | 9,997,813 € | Market | 2026-12-01 19:02:32
-Gregoritsch | 18,670,564 € | Market | 2026-12-01 19:54:11
-Matanović | 27,899,850 € | Market | 2026-12-01 20:24:37
-Kosugi | 5,096,902 € | Market | 2026-12-01 21:38:14
-Abraha | 500,000 € | Market | 2026-12-01 22:00:38
-Goto | 3,944,054 € | Market | 2026-12-02 02:24:29
-Lemke | 705,217 € | Market | 2026-12-02 03:33:21
-Jeltsch | 9,005,586 € | Market | 2026-12-02 03:44:32
-Jeong | 1,346,842 € | Market | 2026-12-02 04:52:42
-Suzuki | 21,081,377 € | Market | 2026-12-02 06:09:35
-Köbbing | 500,000 € | Market | 2026-12-02 06:57:38
-Koné | 1,211,916 € | Market | 2026-12-02 09:06:37
-Laimer | 23,822,029 € | Market | 2026-12-02 14:23:38
+Laimer | 22,570,500 € | Market | 2026-12-02 14:23:38
+Sebulonsen | 5,868,888 € | Market | 2026-12-02 20:33:28
+Moerstedt | 2,581,124 € | Market | 2026-12-02 22:13:32
+Onyedika | 10,402,058 € | Market | 2026-12-02 23:04:19
+Schwolow | 1,817,623 € | Market | 2026-12-02 23:57:35
+Kramarić | 5,679,945 € | Market | 2026-12-03 00:20:39
 Al Dakhil | 500,000 € | Market | 2026-12-03 00:24:36
+Stöger | 500,000 € | Market | 2026-12-03 01:06:21
+Ljubičić | 500,000 € | Market | 2026-12-03 01:11:39
 Heskey | 500,000 € | Market | 2026-12-03 03:44:37
-Davies | 17,865,412 € | Market | 2026-12-03 09:37:40
-Karius | 15,808,101 € | Vanilleeis23 | Kein Ablaufdatum
-Gyamerah | 3,643,379 € | CoachLeisi | Kein Ablaufdatum
-Friedrich | 4,347,105 € | Joel | Kein Ablaufdatum
-Wolf | 7,131,169 € | CoachLeisi | Kein Ablaufdatum
-Posch | 9,188,546 € | Timo Kramer  | Kein Ablaufdatum
-Neuhaus | 8,282,221 € | Robinho | Kein Ablaufdatum
-Baack | 3,286,324 € | Robinho | Kein Ablaufdatum
-Ljubičić | 5,357,659 € | Robinho | Kein Ablaufdatum
-Caci | 17,726,931 € | Sascha187 | Kein Ablaufdatum
-Hložek | 8,651,380 € | Timo Kramer  | Kein Ablaufdatum
-Tella | 7,008,686 € | Vanilleeis23 | Kein Ablaufdatum
-Deman | 11,299,639 € | CoachLeisi | Kein Ablaufdatum
-Ilic | 5,179,070 € | Braunbär7 | Kein Ablaufdatum
-Fábio Silva | 13,791,704 € | CoachLeisi | Kein Ablaufdatum
-Chukwuemeka | 5,098,264 € | Robinho | Kein Ablaufdatum
-Avdullahu | 11,990,150 € | Vanilleeis23 | Kein Ablaufdatum
-Nandja | 2,777,364 € | Julian | Kein Ablaufdatum
-Schnitzer | 3,282,895 € | Braunbär7 | Kein Ablaufdatum
-Seol | 2,714,497 € | CoachLeisi | Kein Ablaufdatum
+Arthur | 12,967,153 € | Market | 2026-12-03 05:27:27
+Minjae | 12,717,509 € | Market | 2026-12-03 08:23:23
+Vagnoman | 10,295,909 € | Market | 2026-12-03 08:33:36
+Davies | 18,109,904 € | Market | 2026-12-03 09:37:40
+Grahl | 500,000 € | Market | 2026-12-03 13:20:42
+Kübler | 1,338,544 € | Market | 2026-12-03 14:35:32
+Grifo | 2,804,933 € | Market | 2026-12-03 19:16:15
+Sambi Lokonga | 3,756,915 € | Market | 2026-12-03 20:27:25
+Scally | 9,030,256 € | Market | 2026-12-03 20:30:33
+Ebnoutalib | 23,596,509 € | Market | 2026-12-03 21:35:27
+Waldschmidt | 500,000 € | Market | 2026-12-04 02:57:27
+Vidović | 5,830,538 € | Market | 2026-12-04 07:25:42
+Gyamerah | 3,882,423 € | CoachLeisi | Kein Ablaufdatum
+Friedrich | 4,291,462 € | Joel | Kein Ablaufdatum
+Wolf | 7,494,957 € | CoachLeisi | Kein Ablaufdatum
+Posch | 8,942,627 € | Timo Kramer  | Kein Ablaufdatum
+Neuhaus | 8,578,445 € | Robinho | Kein Ablaufdatum
+Baack | 3,483,529 € | Robinho | Kein Ablaufdatum
+Bülter | 5,284,277 € | Joel | Kein Ablaufdatum
+Chiarodia | 5,394,970 € | Timo Kramer  | Kein Ablaufdatum
+Caci | 17,857,110 € | Sascha187 | Kein Ablaufdatum
+Hložek | 8,735,255 € | Timo Kramer  | Kein Ablaufdatum
+Tella | 7,295,512 € | Vanilleeis23 | Kein Ablaufdatum
+Deman | 11,312,564 € | CoachLeisi | Kein Ablaufdatum
+Boey | 4,562,169 € | Vanilleeis23 | Kein Ablaufdatum
+Ilic | 5,399,942 € | Braunbär7 | Kein Ablaufdatum
+Fábio Silva | 13,533,655 € | CoachLeisi | Kein Ablaufdatum
+Banzuzi | 16,039,260 € | Joel | Kein Ablaufdatum
+Nandja | 2,651,523 € | Julian | Kein Ablaufdatum
+Schnitzer | 3,639,197 € | Braunbär7 | Kein Ablaufdatum
+Seol | 2,957,147 € | CoachLeisi | Kein Ablaufdatum
+Gadou | 25,521,117 € | Robinho | Kein Ablaufdatum
