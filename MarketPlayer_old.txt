@@ -1,25 +1,25 @@
-Minjae | 12,920,692 € | Market | 2026-12-03 08:23:24
-Vagnoman | 10,363,154 € | Market | 2026-12-03 08:33:37
-Davies | 18,354,611 € | Market | 2026-12-03 09:37:41
-Uzun | 21,345,591 € | Market | 2026-12-03 13:18:18
-Grahl | 500,000 € | Market | 2026-12-03 13:20:43
-Fernández | 15,693,426 € | Market | 2026-12-03 13:36:11
-Kübler | 1,317,489 € | Market | 2026-12-03 14:35:33
-Henrichs | 6,061,885 € | Market | 2026-12-03 15:05:00
-Ndiaye | 2,672,779 € | Market | 2026-12-03 16:40:33
-Grifo | 2,703,133 € | Market | 2026-12-03 19:16:16
-Gantenbein | 509,795 € | Market | 2026-12-03 20:14:48
-Sambi Lokonga | 3,665,275 € | Market | 2026-12-03 20:27:26
-Scally | 9,167,218 € | Market | 2026-12-03 20:30:34
-Zeitler | 771,564 € | Market | 2026-12-03 20:41:02
-Ebnoutalib | 23,790,089 € | Market | 2026-12-03 21:35:28
-Obermair | 11,610,628 € | Market | 2026-12-04 02:26:41
-Ito | 4,062,664 € | Market | 2026-12-04 02:33:55
-Waldschmidt | 500,000 € | Market | 2026-12-04 02:57:28
-Vidović | 5,886,463 € | Market | 2026-12-04 07:25:43
-Batz | 7,078,530 € | Market | 2026-12-04 10:34:57
-Honorat | 6,458,178 € | Market | 2026-12-04 16:54:07
-Wöber | 500,000 € | Market | 2026-12-05 01:02:52
+Vagnoman | 10,363,154 € | Market | 2026-12-03 08:33:36
+Davies | 18,354,611 € | Market | 2026-12-03 09:37:40
+Uzun | 21,345,591 € | Market | 2026-12-03 13:18:17
+Grahl | 500,000 € | Market | 2026-12-03 13:20:42
+Fernández | 15,693,426 € | Market | 2026-12-03 13:36:10
+Kübler | 1,317,489 € | Market | 2026-12-03 14:35:32
+Henrichs | 6,061,885 € | Market | 2026-12-03 15:04:59
+Ndiaye | 2,672,779 € | Market | 2026-12-03 16:40:32
+Grifo | 2,703,133 € | Market | 2026-12-03 19:16:15
+Gantenbein | 509,795 € | Market | 2026-12-03 20:14:47
+Sambi Lokonga | 3,665,275 € | Market | 2026-12-03 20:27:25
+Scally | 9,167,218 € | Market | 2026-12-03 20:30:33
+Zeitler | 771,564 € | Market | 2026-12-03 20:41:01
+Ebnoutalib | 23,790,089 € | Market | 2026-12-03 21:35:27
+Obermair | 11,610,628 € | Market | 2026-12-04 02:26:40
+Ito | 4,062,664 € | Market | 2026-12-04 02:33:54
+Waldschmidt | 500,000 € | Market | 2026-12-04 02:57:27
+Vidović | 5,886,463 € | Market | 2026-12-04 07:25:42
+Batz | 7,078,530 € | Market | 2026-12-04 10:34:56
+Honorat | 6,458,178 € | Market | 2026-12-04 16:54:06
+Wöber | 500,000 € | Market | 2026-12-05 01:02:51
+Flekken | 10,083,129 € | Vanilleeis23 | Kein Ablaufdatum
 Gyamerah | 4,069,899 € | CoachLeisi | Kein Ablaufdatum
 Wolf | 7,843,157 € | CoachLeisi | Kein Ablaufdatum
 Upamecano | 34,343,464 € | Robinho | Kein Ablaufdatum
@@ -28,9 +28,9 @@ Neuhaus | 8,819,782 € | Robinho | Kein Ablaufdatum
 Krauß | 8,731,458 € | CoachLeisi | Kein Ablaufdatum
 Baack | 3,689,349 € | Robinho | Kein Ablaufdatum
 Bülter | 5,636,743 € | Joel | Kein Ablaufdatum
+Sander | 6,554,754 € | Vanilleeis23 | Kein Ablaufdatum
 Caci | 17,952,890 € | Sascha187 | Kein Ablaufdatum
 Hložek | 8,769,591 € | Timo Kramer  | Kein Ablaufdatum
-Boey | 4,989,085 € | Vanilleeis23 | Kein Ablaufdatum
 Fábio Silva | 13,341,524 € | CoachLeisi | Kein Ablaufdatum
 Banzuzi | 16,088,397 € | Joel | Kein Ablaufdatum
 Nandja | 2,522,974 € | Julian | Kein Ablaufdatum
