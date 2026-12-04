@@ -1,4 +1,3 @@
-Ayhan | 2,895,332 € | Market | 2026-12-04 16:14:00
 Honorat | 6,732,742 € | Market | 2026-12-04 16:54:07
 Drewes | 500,000 € | Market | 2026-12-04 17:09:34
 Ilicevic | 1,328,291 € | Market | 2026-12-04 17:41:48
@@ -20,9 +19,6 @@ Latte Lath | 789,330 € | Market | 2026-12-06 03:10:53
 Tillman | 8,299,289 € | Market | 2026-12-06 06:02:50
 Bolin | 3,281,019 € | Market | 2026-12-06 09:27:01
 Ruoppi | 500,000 € | Market | 2026-12-06 13:10:06
-Karius | 16,022,627 € | Vanilleeis23 | Kein Ablaufdatum
-Batz | 7,441,588 € | Vanilleeis23 | Kein Ablaufdatum
-Upamecano | 34,379,690 € | Robinho | Kein Ablaufdatum
 Posch | 8,494,966 € | Timo Kramer  | Kein Ablaufdatum
 Neuhaus | 8,991,000 € | Robinho | Kein Ablaufdatum
 Bülter | 5,940,318 € | Joel | Kein Ablaufdatum
