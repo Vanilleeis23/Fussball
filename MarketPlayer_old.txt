@@ -1,32 +1,26 @@
-Batz | 7,441,588 € | Market | 2026-12-04 10:34:57
-Okon-Engstler | 5,012,258 € | Market | 2026-12-04 11:23:44
-Nyland | 500,000 € | Market | 2026-12-04 12:39:47
-van den Berg | 500,000 € | Market | 2026-12-04 13:04:54
-Ayhan | 2,895,332 € | Market | 2026-12-04 16:14:00
-Honorat | 6,732,742 € | Market | 2026-12-04 16:54:07
-Drewes | 500,000 € | Market | 2026-12-04 17:09:34
-Ilicevic | 1,328,291 € | Market | 2026-12-04 17:41:48
-Jaquez | 4,110,793 € | Market | 2026-12-04 19:27:57
-Pruhs | 500,000 € | Market | 2026-12-04 19:49:08
-Pinckert | 9,813,534 € | Market | 2026-12-04 20:58:39
-Wöber | 500,000 € | Market | 2026-12-05 01:02:52
-Osterhage | 877,385 € | Market | 2026-12-05 07:07:48
-Pimpong | 500,000 € | Market | 2026-12-05 09:19:45
-Philippe | 1,252,977 € | Market | 2026-12-05 09:28:24
-Raab | 500,000 € | Market | 2026-12-05 14:25:49
-Poulsen | 1,486,518 € | Market | 2026-12-05 15:36:45
-Mane | 500,000 € | Market | 2026-12-05 15:44:26
-Hack | 3,653,347 € | Market | 2026-12-05 20:33:13
-Tillman | 8,299,289 € | Market | 2026-12-06 06:02:50
-Flekken | 10,132,186 € | Vanilleeis23 | Kein Ablaufdatum
-Gregoritsch | 19,246,217 € | Robinho | Kein Ablaufdatum
-Gyamerah | 4,176,122 € | CoachLeisi | Kein Ablaufdatum
-Wolf | 8,161,566 € | CoachLeisi | Kein Ablaufdatum
-Upamecano | 34,379,690 € | Robinho | Kein Ablaufdatum
+Batz | 7,441,588 € | Market | 2026-12-04 10:34:56
+Okon-Engstler | 5,012,258 € | Market | 2026-12-04 11:23:43
+Nyland | 500,000 € | Market | 2026-12-04 12:39:46
+van den Berg | 500,000 € | Market | 2026-12-04 13:04:53
+Ayhan | 2,895,332 € | Market | 2026-12-04 16:13:59
+Honorat | 6,732,742 € | Market | 2026-12-04 16:54:06
+Drewes | 500,000 € | Market | 2026-12-04 17:09:33
+Ilicevic | 1,328,291 € | Market | 2026-12-04 17:41:47
+Jaquez | 4,110,793 € | Market | 2026-12-04 19:27:56
+Pruhs | 500,000 € | Market | 2026-12-04 19:49:07
+Pinckert | 9,813,534 € | Market | 2026-12-04 20:58:38
+Wöber | 500,000 € | Market | 2026-12-05 01:02:51
+Osterhage | 877,385 € | Market | 2026-12-05 07:07:47
+Pimpong | 500,000 € | Market | 2026-12-05 09:19:44
+Philippe | 1,252,977 € | Market | 2026-12-05 09:28:23
+Raab | 500,000 € | Market | 2026-12-05 14:25:48
+Poulsen | 1,486,518 € | Market | 2026-12-05 15:36:44
+Mane | 500,000 € | Market | 2026-12-05 15:44:25
+Hack | 3,653,347 € | Market | 2026-12-05 20:33:12
+Latte Lath | 789,330 € | Market | 2026-12-06 03:10:52
+Tillman | 8,299,289 € | Market | 2026-12-06 06:02:49
 Posch | 8,494,966 € | Timo Kramer  | Kein Ablaufdatum
 Neuhaus | 8,991,000 € | Robinho | Kein Ablaufdatum
-Rönnow | 11,275,854 € | CoachLeisi | Kein Ablaufdatum
-Krauß | 8,785,574 € | CoachLeisi | Kein Ablaufdatum
 Bülter | 5,940,318 € | Joel | Kein Ablaufdatum
 Caci | 18,025,555 € | Sascha187 | Kein Ablaufdatum
 Hložek | 8,748,669 € | Timo Kramer  | Kein Ablaufdatum
