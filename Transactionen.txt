@@ -1,3 +1,8 @@
+[{"slr": "CoachLeisi"}, {"pn": "Wolf"}, {"trp": 8161566}, {"dt": "2026-12-04T10:21:39Z"}]
+[{"slr": "CoachLeisi"}, {"pn": "Krauß"}, {"trp": 8785574}, {"dt": "2026-12-04T10:21:35Z"}]
+[{"slr": "CoachLeisi"}, {"pn": "Rönnow"}, {"trp": 11275854}, {"dt": "2026-12-04T10:21:32Z"}]
+[{"slr": "CoachLeisi"}, {"pn": "Gyamerah"}, {"trp": 4176122}, {"dt": "2026-12-04T10:21:29Z"}]
+[{"slr": "Vanilleeis23"}, {"pn": "Flekken"}, {"trp": 10132186}, {"dt": "2026-12-04T10:09:50Z"}]
 [{"byr": "CoachLeisi"}, {"pn": "Ulreich"}, {"trp": 1100000}, {"dt": "2026-12-04T08:30:09Z"}]
 [{"byr": "Vanilleeis23"}, {"pn": "Obermair"}, {"trp": 11865247}, {"dt": "2026-12-04T03:26:48Z"}]
 [{"slr": "CoachLeisi"}, {"pn": "Seol"}, {"trp": 3255845}, {"dt": "2026-12-04T02:10:27Z"}]
