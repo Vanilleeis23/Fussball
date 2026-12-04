@@ -1,35 +1,34 @@
-Ndiaye | 2,672,779 € | Market | 2026-12-03 16:40:32
-Grifo | 2,703,133 € | Market | 2026-12-03 19:16:15
-Gantenbein | 509,795 € | Market | 2026-12-03 20:14:47
-Sambi Lokonga | 3,665,275 € | Market | 2026-12-03 20:27:25
-Scally | 9,167,218 € | Market | 2026-12-03 20:30:33
-Zeitler | 771,564 € | Market | 2026-12-03 20:41:01
-Ebnoutalib | 23,790,089 € | Market | 2026-12-03 21:35:27
-Obermair | 11,610,628 € | Market | 2026-12-04 02:26:40
-Ito | 4,062,664 € | Market | 2026-12-04 02:33:54
-Waldschmidt | 500,000 € | Market | 2026-12-04 02:57:27
-Batista Meier | 500,000 € | Market | 2026-12-04 07:14:45
-Vidović | 5,886,463 € | Market | 2026-12-04 07:25:42
-Ulreich | 607,092 € | Market | 2026-12-04 07:29:47
-Batz | 7,078,530 € | Market | 2026-12-04 10:34:56
-Okon-Engstler | 4,712,374 € | Market | 2026-12-04 11:23:43
-Honorat | 6,458,178 € | Market | 2026-12-04 16:54:06
-Ilicevic | 1,445,345 € | Market | 2026-12-04 17:41:47
-Wöber | 500,000 € | Market | 2026-12-05 01:02:51
-Pimpong | 500,000 € | Market | 2026-12-05 09:19:44
-Raab | 500,000 € | Market | 2026-12-05 14:25:48
-Flekken | 10,083,129 € | Vanilleeis23 | Kein Ablaufdatum
-Gyamerah | 4,069,899 € | CoachLeisi | Kein Ablaufdatum
-Wolf | 7,843,157 € | CoachLeisi | Kein Ablaufdatum
-Posch | 8,706,394 € | Timo Kramer  | Kein Ablaufdatum
-Neuhaus | 8,819,782 € | Robinho | Kein Ablaufdatum
-Krauß | 8,731,458 € | CoachLeisi | Kein Ablaufdatum
-Bülter | 5,636,743 € | Joel | Kein Ablaufdatum
-Sander | 6,554,754 € | Vanilleeis23 | Kein Ablaufdatum
-Caci | 17,952,890 € | Sascha187 | Kein Ablaufdatum
-Hložek | 8,769,591 € | Timo Kramer  | Kein Ablaufdatum
-Scherhant | 24,398,444 € | Robinho | Kein Ablaufdatum
-Chuki | 11,969,587 € | Robinho | Kein Ablaufdatum
-Nandja | 2,522,974 € | Julian | Kein Ablaufdatum
-Seol | 3,145,705 € | CoachLeisi | Kein Ablaufdatum
-Gadou | 25,547,781 € | Robinho | Kein Ablaufdatum
+Batz | 7,441,588 € | Market | 2026-12-04 10:34:57
+Okon-Engstler | 5,012,258 € | Market | 2026-12-04 11:23:44
+Nyland | 500,000 € | Market | 2026-12-04 12:39:47
+van den Berg | 500,000 € | Market | 2026-12-04 13:04:54
+Ayhan | 2,895,332 € | Market | 2026-12-04 16:14:00
+Honorat | 6,732,742 € | Market | 2026-12-04 16:54:07
+Drewes | 500,000 € | Market | 2026-12-04 17:09:34
+Ilicevic | 1,328,291 € | Market | 2026-12-04 17:41:48
+Jaquez | 4,110,793 € | Market | 2026-12-04 19:27:57
+Pruhs | 500,000 € | Market | 2026-12-04 19:49:08
+Pinckert | 9,813,534 € | Market | 2026-12-04 20:58:39
+Wöber | 500,000 € | Market | 2026-12-05 01:02:52
+Osterhage | 877,385 € | Market | 2026-12-05 07:07:48
+Pimpong | 500,000 € | Market | 2026-12-05 09:19:45
+Philippe | 1,252,977 € | Market | 2026-12-05 09:28:24
+Raab | 500,000 € | Market | 2026-12-05 14:25:49
+Poulsen | 1,486,518 € | Market | 2026-12-05 15:36:45
+Mane | 500,000 € | Market | 2026-12-05 15:44:26
+Hack | 3,653,347 € | Market | 2026-12-05 20:33:13
+Tillman | 8,299,289 € | Market | 2026-12-06 06:02:50
+Flekken | 10,132,186 € | Vanilleeis23 | Kein Ablaufdatum
+Gregoritsch | 19,246,217 € | Robinho | Kein Ablaufdatum
+Gyamerah | 4,176,122 € | CoachLeisi | Kein Ablaufdatum
+Wolf | 8,161,566 € | CoachLeisi | Kein Ablaufdatum
+Upamecano | 34,379,690 € | Robinho | Kein Ablaufdatum
+Posch | 8,494,966 € | Timo Kramer  | Kein Ablaufdatum
+Neuhaus | 8,991,000 € | Robinho | Kein Ablaufdatum
+Rönnow | 11,275,854 € | CoachLeisi | Kein Ablaufdatum
+Krauß | 8,785,574 € | CoachLeisi | Kein Ablaufdatum
+Bülter | 5,940,318 € | Joel | Kein Ablaufdatum
+Caci | 18,025,555 € | Sascha187 | Kein Ablaufdatum
+Hložek | 8,748,669 € | Timo Kramer  | Kein Ablaufdatum
+Scherhant | 24,516,388 € | Robinho | Kein Ablaufdatum
+Nandja | 2,396,824 € | Julian | Kein Ablaufdatum

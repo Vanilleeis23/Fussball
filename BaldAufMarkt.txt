@@ -1,11 +1,9 @@
 ==================================================
  VERKAUF AN DEN MARKT (VERLAUF)
- REFERENZ: Ilicevic (2026-11-17 00:01:46) [Transactionen.txt]
+ REFERENZ: Tillman (2026-11-17 20:29:46) [Transactionen.txt]
 ==================================================
 
 --- 10 Spieler davor (historisch) ---
-  2026-11-15 17:31:42 | Obermair
-  2026-11-15 18:11:50 | Ebnoutalib
   2026-11-15 18:19:48 | Sambi Lokonga
   2026-11-15 21:06:30 | Onyedika
   2026-11-15 21:07:31 | Sebulonsen
@@ -14,18 +12,20 @@
   2026-11-16 22:00:26 | Uzun
   2026-11-16 22:02:51 | Fernández
   2026-11-16 23:10:27 | Batz
+  2026-11-17 00:01:46 | Ilicevic
+  2026-11-17 06:02:39 | Okon-Engstler
 
 --- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
-  2026-11-17 06:02:39 | Okon-Engstler <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
-  2026-11-17 20:29:46 | Tillman
-  2026-11-17 23:23:32 | Ayhan
+  2026-11-17 23:23:32 | Ayhan <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
   2026-11-17 23:25:15 | Inácio
-  2026-11-17 23:34:53 | Hack
+  2026-11-17 23:34:53 | Hack <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
   2026-11-18 17:23:35 | Mohya
   2026-11-18 23:28:27 | Uduokhai
   2026-11-19 08:57:17 | Moore
   2026-11-19 12:01:59 | Widmer
   2026-11-19 23:10:44 | Njinmah
+  2026-11-19 23:24:24 | Kleindienst
+  2026-11-20 09:04:17 | El Mala <-- SKIP (KÜRZLICH GEKAUFT)
 
 
-=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Ilicevic' nicht in ÜberMarktGelaufen.txt gefunden. ===
+=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Tillman' nicht in ÜberMarktGelaufen.txt gefunden. ===
