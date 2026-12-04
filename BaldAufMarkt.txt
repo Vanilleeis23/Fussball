@@ -16,7 +16,7 @@
   2026-11-17 06:02:39 | Okon-Engstler
 
 --- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
-  2026-11-17 23:23:32 | Ayhan <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
+  2026-11-17 23:23:32 | Ayhan <-- SKIP (KÜRZLICH GEKAUFT)
   2026-11-17 23:25:15 | Inácio
   2026-11-17 23:34:53 | Hack <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
   2026-11-18 17:23:35 | Mohya
