@@ -1,8 +1,3 @@
-Jóhannesson | 2,963,258 € | Market | 2026-12-05 04:50:51
-Osterhage | 752,891 € | Market | 2026-12-05 07:07:47
-Mokwa | 7,135,947 € | Market | 2026-12-05 08:34:08
-Pimpong | 500,000 € | Market | 2026-12-05 09:19:44
-Philippe | 1,128,382 € | Market | 2026-12-05 09:28:23
 Günther | 7,331,343 € | Market | 2026-12-05 10:52:54
 Conté | 14,079,264 € | Market | 2026-12-05 13:40:52
 Raab | 500,000 € | Market | 2026-12-05 14:25:48
@@ -11,15 +6,18 @@ Mane | 500,000 € | Market | 2026-12-05 15:44:25
 Hack | 3,529,654 € | Market | 2026-12-05 20:33:12
 Irié | 1,377,424 € | Market | 2026-12-05 22:15:46
 Latte Lath | 682,100 € | Market | 2026-12-06 03:10:52
+Uduokhai | 2,952,915 € | Market | 2026-12-06 04:43:05
 Tillman | 8,457,722 € | Market | 2026-12-06 06:02:49
 Mohya | 10,712,407 € | Market | 2026-12-06 07:16:37
 Bolin | 3,206,331 € | Market | 2026-12-06 09:27:00
 Nwaneri | 5,082,520 € | Market | 2026-12-06 10:44:23
+Rosenfelder | 2,118,304 € | Market | 2026-12-06 13:04:10
 Ruoppi | 500,000 € | Market | 2026-12-06 13:10:05
 Siebeking | 500,000 € | Market | 2026-12-06 19:04:43
 Albert | 3,177,322 € | Market | 2026-12-06 20:24:30
 Soylu | 500,000 € | Market | 2026-12-06 20:39:03
 Fleck | 500,000 € | Market | 2026-12-06 21:51:47
+Oermann | 500,000 € | Market | 2026-12-06 23:21:17
 Henrichs | 6,627,333 € | Braunbär7 | Kein Ablaufdatum
 Bülter | 6,182,380 € | Joel | Kein Ablaufdatum
 Pinckert | 9,905,521 € | Braunbär7 | Kein Ablaufdatum

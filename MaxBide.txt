@@ -1,8 +1,8 @@
 Summen pro Nutzer (absteigend sortiert):
 
 Vincent : 130.512.578 €
+Vanilleeis23 : 100.920.735 €
 Joel : 95.048.603 €
-Vanilleeis23 : 93.128.947 €
 Timo Kramer : 86.790.944 €
 Robinho : 84.570.374 €
 Philipp : 75.715.444 €
@@ -10,4 +10,4 @@ Sascha187 : 72.273.708 €
 CoachLeisi : 68.414.520 €
 Braunbär7 : 65.506.570 €
 MirkoHengst : 65.208.920 €
-Julian : 64.388.636 €
+Julian : 59.476.636 €
