@@ -1,10 +1,9 @@
 ==================================================
  VERKAUF AN DEN MARKT (VERLAUF)
- REFERENZ: Mohya (2026-11-18 17:23:35) [Transactionen.txt]
+ REFERENZ: Uduokhai (2026-11-18 23:28:27) [Transactionen.txt]
 ==================================================
 
 --- 10 Spieler davor (historisch) ---
-  2026-11-16 16:58:14 | Arthur
   2026-11-16 22:00:26 | Uzun
   2026-11-16 22:02:51 | Fernández
   2026-11-16 23:10:27 | Batz
@@ -14,9 +13,9 @@
   2026-11-17 23:23:32 | Ayhan
   2026-11-17 23:25:15 | Inácio
   2026-11-17 23:34:53 | Hack
+  2026-11-18 17:23:35 | Mohya
 
 --- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
-  2026-11-18 23:28:27 | Uduokhai
   2026-11-19 08:57:17 | Moore
   2026-11-19 12:01:59 | Widmer
   2026-11-19 23:10:44 | Njinmah
@@ -26,6 +25,7 @@
   2026-11-20 11:06:16 | Uno
   2026-11-20 13:00:56 | Müller
   2026-11-20 13:00:59 | Culbreath
+  2026-11-20 13:01:02 | Köhn
 
 
-=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Albert' nicht in ÜberMarktGelaufen.txt gefunden. ===
+=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Oermann' nicht in ÜberMarktGelaufen.txt gefunden. ===
