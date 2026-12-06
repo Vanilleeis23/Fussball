@@ -1,31 +1,59 @@
 ==================================================
  VERKAUF AN DEN MARKT (VERLAUF)
- REFERENZ: Moore (2026-11-19 08:57:17) [Transactionen.txt]
+ REFERENZ: El Mala (2026-11-20 09:04:17) [Transactionen.txt]
 ==================================================
 
 --- 10 Spieler davor (historisch) ---
-  2026-11-16 22:02:51 | Fernández
-  2026-11-16 23:10:27 | Batz
-  2026-11-17 00:01:46 | Ilicevic
-  2026-11-17 06:02:39 | Okon-Engstler
   2026-11-17 20:29:46 | Tillman
   2026-11-17 23:23:32 | Ayhan
   2026-11-17 23:25:15 | Inácio
   2026-11-17 23:34:53 | Hack
   2026-11-18 17:23:35 | Mohya
   2026-11-18 23:28:27 | Uduokhai
+  2026-11-19 08:57:17 | Moore
+  2026-11-19 12:01:59 | Widmer
+  2026-11-19 23:10:44 | Njinmah
+  2026-11-19 23:24:24 | Kleindienst
 
 --- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
-  2026-11-19 12:01:59 | Widmer
-  2026-11-19 23:10:44 | Njinmah <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
-  2026-11-19 23:24:24 | Kleindienst <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
-  2026-11-20 09:04:17 | El Mala <-- SKIP (KÜRZLICH GEKAUFT)
   2026-11-20 11:06:13 | Imeri
   2026-11-20 11:06:16 | Uno
   2026-11-20 13:00:56 | Müller
   2026-11-20 13:00:59 | Culbreath
   2026-11-20 13:01:02 | Köhn
   2026-11-20 13:01:05 | Ache
+  2026-11-20 15:11:38 | Ogundu
+  2026-11-20 16:54:16 | Zagadou
+  2026-11-20 16:54:29 | Ouédraogo
+  2026-11-20 18:40:21 | Silas
 
 
-=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Moore' nicht in ÜberMarktGelaufen.txt gefunden. ===
+==================================================
+ ÜBER DEN MARKT GELAUFEN (VERLAUF)
+ REFERENZ: Kofane (2026-12-06 07:04:55) [ÜberMarktGelaufen.txt]
+==================================================
+
+--- 10 Spieler davor (historisch) ---
+  2026-08-19 17:47:31 | Skov
+  2026-08-19 18:45:54 | Quetant
+  2026-08-19 20:52:23 | Njinmah
+  2026-08-20 12:46:21 | Stalmach
+  2026-08-20 15:59:37 | Andrich
+  2026-08-20 23:42:52 | Chabot
+  2026-08-20 23:42:52 | Sauer
+  2026-08-21 00:44:18 | Pauli
+  2026-08-21 01:39:11 | Bahoya
+  2026-08-21 03:56:39 | Chaïbi
+
+--- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
+  2026-08-21 09:56:04 | Sebulonsen
+  2026-08-21 12:46:46 | Hansen
+  2026-08-21 12:46:46 | Tape
+  2026-08-21 15:09:56 | Dahmen
+  2026-08-21 15:09:56 | Reggiani
+  2026-08-22 00:40:29 | Grüger
+  2026-08-22 01:37:12 | Michel
+  2026-08-22 06:48:28 | Bellingham
+  2026-08-22 06:48:28 | Leopold
+  2026-08-22 08:58:24 | Mane
+
