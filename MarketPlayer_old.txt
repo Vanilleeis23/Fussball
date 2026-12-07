@@ -1,19 +1,22 @@
-El Mala | 3,488,925 € | Market | 2026-12-07 03:43:46
-Vozar | 500,000 € | Market | 2026-12-07 03:48:02
-Kofane | 5,533,760 € | Market | 2026-12-07 04:52:55
-Assignon | 500,000 € | Market | 2026-12-07 04:57:37
-Yamamoto | 500,000 € | Market | 2026-12-07 08:09:39
 Njinmah | 5,081,162 € | Market | 2026-12-07 09:20:57
 Lehmann | 500,000 € | Market | 2026-12-07 14:23:19
 Kleindienst | 5,514,956 € | Market | 2026-12-07 17:57:40
 Culbreath | 2,243,858 € | Market | 2026-12-07 20:11:17
+Eichhorn | 2,689,130 € | Market | 2026-12-07 20:17:11
+Otávio | 500,000 € | Market | 2026-12-07 21:44:10
 Nicolas | 4,529,141 € | Market | 2026-12-07 23:00:59
 Kohr | 500,000 € | Market | 2026-12-07 23:58:53
+Kobel | 20,688,533 € | Market | 2026-12-08 00:30:22
 Müller | 1,951,697 € | Market | 2026-12-08 03:07:57
 Widmer | 2,481,822 € | Market | 2026-12-08 04:38:01
 Ndiaye | 500,000 € | Market | 2026-12-08 06:20:59
+Gayret | 500,000 € | Market | 2026-12-08 07:33:24
 Ogbus | 500,000 € | Market | 2026-12-08 08:07:15
+Uno | 4,048,773 € | Market | 2026-12-08 11:52:24
 Imeri | 3,124,780 € | Market | 2026-12-08 14:32:10
+Arrhov | 500,000 € | Market | 2026-12-08 17:43:26
+Lee | 5,078,323 € | Market | 2026-12-08 17:50:23
+Ache | 4,465,940 € | Market | 2026-12-08 21:20:29
 Henrichs | 7,193,430 € | Braunbär7 | Kein Ablaufdatum
 Friedl | 19,250,460 € | Braunbär7 | Kein Ablaufdatum
 Bülter | 6,646,940 € | Joel | Kein Ablaufdatum
