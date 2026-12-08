@@ -1,9 +1,10 @@
 ==================================================
  VERKAUF AN DEN MARKT (VERLAUF)
- REFERENZ: Moreira (2026-11-20 19:44:09) [Transactionen.txt]
+ REFERENZ: ter Horst (2026-11-20 19:28:43) [Transactionen.txt]
 ==================================================
 
 --- 10 Spieler davor (historisch) ---
+  2026-11-20 13:01:02 | Köhn
   2026-11-20 13:01:05 | Ache
   2026-11-20 15:11:38 | Ogundu
   2026-11-20 16:54:16 | Zagadou
@@ -13,9 +14,9 @@
   2026-11-20 18:54:18 | Adamu
   2026-11-20 18:54:27 | Le Joncour
   2026-11-20 19:28:40 | Pieringer
-  2026-11-20 19:28:43 | ter Horst
 
 --- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
+  2026-11-20 19:44:09 | Moreira <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
   2026-11-20 19:44:12 | Banks
   2026-11-20 20:44:26 | Baku
   2026-11-20 21:05:50 | Tiago Tomás
@@ -25,7 +26,6 @@
   2026-11-21 16:41:12 | Boniface
   2026-11-21 18:26:29 | Kabak
   2026-11-21 19:04:14 | Höler
-  2026-11-22 08:27:09 | Spalt
 
 
-=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Chandler' nicht in ÜberMarktGelaufen.txt gefunden. ===
+=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'ter Horst' nicht in ÜberMarktGelaufen.txt gefunden. ===
