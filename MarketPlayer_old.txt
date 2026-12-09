@@ -1,28 +1,28 @@
-Uno | 3,940,503 € | Market | 2026-12-08 11:52:24
-Köhn | 3,778,546 € | Market | 2026-12-08 13:33:50
-Imeri | 2,981,220 € | Market | 2026-12-08 14:32:10
-Ouédraogo | 1,518,630 € | Market | 2026-12-08 16:24:50
-Silas | 1,165,517 € | Market | 2026-12-08 17:24:43
-Arrhov | 500,000 € | Market | 2026-12-08 17:43:26
-Lee | 4,981,804 € | Market | 2026-12-08 17:50:23
-Gendrey | 500,000 € | Market | 2026-12-08 18:11:37
-Ache | 4,406,431 € | Market | 2026-12-08 21:20:29
-Kolke | 500,000 € | Market | 2026-12-09 00:51:19
-Adamu | 2,955,617 € | Market | 2026-12-09 03:18:48
-Itten | 500,000 € | Market | 2026-12-09 03:48:33
-Pieringer | 2,684,685 € | Market | 2026-12-09 06:14:10
-Stark | 500,000 € | Market | 2026-12-09 07:38:08
-Moreira | 19,352,836 € | Market | 2026-12-09 09:20:47
-Ogundu | 1,809,033 € | Market | 2026-12-09 11:14:16
-Le Joncour | 2,726,254 € | Market | 2026-12-09 15:10:09
-ter Horst | 7,004,714 € | Market | 2026-12-09 15:50:47
-Chandler | 500,000 € | Market | 2026-12-09 16:59:48
-Labrović | 500,000 € | Market | 2026-12-09 18:51:04
+Kolke | 500,000 € | Market | 2026-12-09 00:51:20
+Adamu | 2,955,617 € | Market | 2026-12-09 03:18:49
+Itten | 500,000 € | Market | 2026-12-09 03:48:34
+Pieringer | 2,684,685 € | Market | 2026-12-09 06:14:11
+Stark | 500,000 € | Market | 2026-12-09 07:38:09
+Nadir | 500,000 € | Market | 2026-12-09 07:54:10
+Moreira | 19,352,836 € | Market | 2026-12-09 09:20:48
+Burcu | 500,000 € | Market | 2026-12-09 09:25:37
+Reggiani | 500,000 € | Market | 2026-12-09 10:45:00
+Ogundu | 1,809,033 € | Market | 2026-12-09 11:14:17
+Stergiou | 500,000 € | Market | 2026-12-09 12:32:48
+Le Joncour | 2,726,254 € | Market | 2026-12-09 15:10:10
+ter Horst | 7,004,714 € | Market | 2026-12-09 15:50:48
+Chandler | 500,000 € | Market | 2026-12-09 16:59:49
+Banks | 4,342,618 € | Market | 2026-12-09 18:34:52
+Labrović | 500,000 € | Market | 2026-12-09 18:51:05
+Zagadou | 1,304,726 € | Market | 2026-12-10 04:21:07
+Gomis | 15,815,938 € | Market | 2026-12-10 08:00:10
+Skov | 500,000 € | Market | 2026-12-10 10:00:52
+Tiago Tomás | 3,110,943 € | Market | 2026-12-10 10:15:19
+Baku | 19,464,615 € | Market | 2026-12-10 10:24:59
 Karius | 16,182,438 € | Vanilleeis23 | Kein Ablaufdatum
 Ulreich | 2,545,230 € | CoachLeisi | Kein Ablaufdatum
-Henrichs | 7,463,177 € | Braunbär7 | Kein Ablaufdatum
 Friedl | 19,349,180 € | Braunbär7 | Kein Ablaufdatum
 Neuhaus | 8,457,216 € | Timo Kramer  | Kein Ablaufdatum
 Bülter | 6,872,710 € | Joel | Kein Ablaufdatum
-Ilic | 5,275,175 € | Braunbär7 | Kein Ablaufdatum
+Irié | 1,532,842 € | CoachLeisi | Kein Ablaufdatum
 Avdullahu | 12,444,544 € | Vanilleeis23 | Kein Ablaufdatum

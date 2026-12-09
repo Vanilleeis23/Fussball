@@ -1,28 +1,29 @@
-Kolke | 500,000 € | Market | 2026-12-09 00:51:20
-Adamu | 2,955,617 € | Market | 2026-12-09 03:18:49
-Itten | 500,000 € | Market | 2026-12-09 03:48:34
-Pieringer | 2,684,685 € | Market | 2026-12-09 06:14:11
+Pieringer | 2,557,872 € | Market | 2026-12-09 06:14:11
 Stark | 500,000 € | Market | 2026-12-09 07:38:09
 Nadir | 500,000 € | Market | 2026-12-09 07:54:10
-Moreira | 19,352,836 € | Market | 2026-12-09 09:20:48
+Moreira | 19,515,575 € | Market | 2026-12-09 09:20:48
 Burcu | 500,000 € | Market | 2026-12-09 09:25:37
 Reggiani | 500,000 € | Market | 2026-12-09 10:45:00
-Ogundu | 1,809,033 € | Market | 2026-12-09 11:14:17
+Ogundu | 1,685,104 € | Market | 2026-12-09 11:14:17
 Stergiou | 500,000 € | Market | 2026-12-09 12:32:48
-Le Joncour | 2,726,254 € | Market | 2026-12-09 15:10:10
-ter Horst | 7,004,714 € | Market | 2026-12-09 15:50:48
+Le Joncour | 2,594,829 € | Market | 2026-12-09 15:10:10
+ter Horst | 6,802,159 € | Market | 2026-12-09 15:50:48
 Chandler | 500,000 € | Market | 2026-12-09 16:59:49
-Banks | 4,342,618 € | Market | 2026-12-09 18:34:52
+Da Costa | 5,613,312 € | Market | 2026-12-09 17:10:39
+Banks | 4,234,171 € | Market | 2026-12-09 18:34:52
 Labrović | 500,000 € | Market | 2026-12-09 18:51:05
-Zagadou | 1,304,726 € | Market | 2026-12-10 04:21:07
-Gomis | 15,815,938 € | Market | 2026-12-10 08:00:10
+Lynen | 2,555,707 € | Market | 2026-12-09 21:09:22
+Doué | 5,190,383 € | Market | 2026-12-09 21:51:24
+Zagadou | 1,209,861 € | Market | 2026-12-10 04:21:07
+Binder | 5,607,880 € | Market | 2026-12-10 06:04:57
+Gomis | 15,942,335 € | Market | 2026-12-10 08:00:10
 Skov | 500,000 € | Market | 2026-12-10 10:00:52
-Tiago Tomás | 3,110,943 € | Market | 2026-12-10 10:15:19
-Baku | 19,464,615 € | Market | 2026-12-10 10:24:59
-Karius | 16,182,438 € | Vanilleeis23 | Kein Ablaufdatum
-Ulreich | 2,545,230 € | CoachLeisi | Kein Ablaufdatum
-Friedl | 19,349,180 € | Braunbär7 | Kein Ablaufdatum
-Neuhaus | 8,457,216 € | Timo Kramer  | Kein Ablaufdatum
-Bülter | 6,872,710 € | Joel | Kein Ablaufdatum
-Irié | 1,532,842 € | CoachLeisi | Kein Ablaufdatum
-Avdullahu | 12,444,544 € | Vanilleeis23 | Kein Ablaufdatum
+Tiago Tomás | 3,050,313 € | Market | 2026-12-10 10:15:19
+Baku | 19,507,972 € | Market | 2026-12-10 10:24:59
+Karius | 16,199,910 € | Vanilleeis23 | Kein Ablaufdatum
+Ulreich | 2,843,655 € | CoachLeisi | Kein Ablaufdatum
+Friedl | 19,440,154 € | Braunbär7 | Kein Ablaufdatum
+Neuhaus | 8,208,044 € | Timo Kramer  | Kein Ablaufdatum
+Bülter | 7,084,531 € | Joel | Kein Ablaufdatum
+Irié | 1,776,604 € | CoachLeisi | Kein Ablaufdatum
+Avdullahu | 12,491,855 € | Vanilleeis23 | Kein Ablaufdatum
