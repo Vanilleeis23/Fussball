@@ -1,28 +1,26 @@
-Stark | 500,000 € | Market | 2026-12-09 07:38:08
-Nadir | 500,000 € | Market | 2026-12-09 07:54:09
-Moreira | 19,515,575 € | Market | 2026-12-09 09:20:47
-Burcu | 500,000 € | Market | 2026-12-09 09:25:36
-Reggiani | 500,000 € | Market | 2026-12-09 10:44:59
-Ogundu | 1,685,104 € | Market | 2026-12-09 11:14:16
-Stergiou | 500,000 € | Market | 2026-12-09 12:32:47
-Le Joncour | 2,594,829 € | Market | 2026-12-09 15:10:09
-ter Horst | 6,802,159 € | Market | 2026-12-09 15:50:47
-Chandler | 500,000 € | Market | 2026-12-09 16:59:48
-Da Costa | 5,613,312 € | Market | 2026-12-09 17:10:38
-Banks | 4,234,171 € | Market | 2026-12-09 18:34:51
-Labrović | 500,000 € | Market | 2026-12-09 18:51:04
-Lynen | 2,555,707 € | Market | 2026-12-09 21:09:21
-Doué | 5,190,383 € | Market | 2026-12-09 21:51:23
+Lippmann | 500,000 € | Market | 2026-12-09 23:06:59
+Stage | 2,241,701 € | Market | 2026-12-10 00:31:07
+Stalmach | 500,000 € | Market | 2026-12-10 01:42:02
 Zagadou | 1,209,861 € | Market | 2026-12-10 04:21:06
 Binder | 5,607,880 € | Market | 2026-12-10 06:04:56
+Olschowsky | 500,000 € | Market | 2026-12-10 06:36:35
 Gomis | 15,942,335 € | Market | 2026-12-10 08:00:09
 Skov | 500,000 € | Market | 2026-12-10 10:00:51
+Atubolu | 16,007,033 € | Market | 2026-12-10 10:03:51
 Tiago Tomás | 3,050,313 € | Market | 2026-12-10 10:15:18
 Baku | 19,507,972 € | Market | 2026-12-10 10:24:58
+El Ouahdi | 5,346,245 € | Market | 2026-12-10 11:07:18
+Höler | 2,393,892 € | Market | 2026-12-10 13:21:25
+Agu | 500,000 € | Market | 2026-12-10 17:08:07
+Kane | 47,192,890 € | Market | 2026-12-10 19:22:20
+Konoplia | 500,000 € | Market | 2026-12-10 20:27:59
+Urbig | 9,710,921 € | Market | 2026-12-11 02:07:26
+Bakayoko | 1,832,047 € | Market | 2026-12-11 10:23:45
+Bell | 500,000 € | Market | 2026-12-11 13:06:38
+Kabak | 13,645,965 € | Market | 2026-12-11 17:08:09
 Karius | 16,199,910 € | Vanilleeis23 | Kein Ablaufdatum
 Ulreich | 2,843,655 € | CoachLeisi | Kein Ablaufdatum
 Friedl | 19,440,154 € | Braunbär7 | Kein Ablaufdatum
 Neuhaus | 8,208,044 € | Timo Kramer  | Kein Ablaufdatum
 Bülter | 7,084,531 € | Joel | Kein Ablaufdatum
 Irié | 1,776,604 € | CoachLeisi | Kein Ablaufdatum
-Avdullahu | 12,491,855 € | Vanilleeis23 | Kein Ablaufdatum

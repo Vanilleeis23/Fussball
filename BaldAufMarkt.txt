@@ -1,10 +1,9 @@
 ==================================================
  VERKAUF AN DEN MARKT (VERLAUF)
- REFERENZ: Lynen (2026-11-20 23:25:16) [Transactionen.txt]
+ REFERENZ: Kane (2026-11-21 12:41:05) [Transactionen.txt]
 ==================================================
 
 --- 10 Spieler davor (historisch) ---
-  2026-11-20 18:54:15 | El Ouahdi
   2026-11-20 18:54:18 | Adamu
   2026-11-20 18:54:27 | Le Joncour
   2026-11-20 19:28:40 | Pieringer
@@ -14,18 +13,19 @@
   2026-11-20 20:44:26 | Baku
   2026-11-20 21:05:50 | Tiago Tomás
   2026-11-20 21:17:12 | Gomis
+  2026-11-20 23:25:16 | Lynen
 
 --- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
-  2026-11-21 12:41:05 | Kane
   2026-11-21 16:41:12 | Boniface
-  2026-11-21 18:26:29 | Kabak
-  2026-11-21 19:04:14 | Höler
+  2026-11-21 18:26:29 | Kabak <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
+  2026-11-21 19:04:14 | Höler <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
   2026-11-22 08:27:09 | Spalt
   2026-11-22 12:19:17 | Müller
   2026-11-22 13:21:52 | Rots
   2026-11-22 23:01:23 | Adeline
   2026-11-22 23:01:35 | Hollerbach
   2026-11-23 12:12:56 | Muheim
+  2026-11-23 15:47:56 | Dinkçi
 
 
-=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Doué' nicht in ÜberMarktGelaufen.txt gefunden. ===
+=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Kane' nicht in ÜberMarktGelaufen.txt gefunden. ===
