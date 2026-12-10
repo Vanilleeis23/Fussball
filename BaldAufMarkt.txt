@@ -28,4 +28,4 @@
   2026-11-25 06:02:47 | Nebel
 
 
-=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Bredlow' nicht in ÜberMarktGelaufen.txt gefunden. ===
+=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Can' nicht in ÜberMarktGelaufen.txt gefunden. ===
