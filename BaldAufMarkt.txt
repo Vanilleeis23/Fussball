@@ -28,4 +28,32 @@
   2026-11-27 16:18:37 | Musiala
 
 
-=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Kömür' nicht in ÜberMarktGelaufen.txt gefunden. ===
+==================================================
+ ÜBER DEN MARKT GELAUFEN (VERLAUF)
+ REFERENZ: Nartey (2026-12-11 10:13:13) [ÜberMarktGelaufen.txt]
+==================================================
+
+--- 10 Spieler davor (historisch) ---
+  2026-08-24 01:34:28 | Castañeda
+  2026-08-24 05:15:40 | Jeong
+  2026-08-24 07:00:17 | Marino
+  2026-08-24 07:52:27 | Grüll
+  2026-08-24 07:52:27 | Mensah
+  2026-08-24 12:03:06 | Petersson
+  2026-08-24 13:43:01 | Amoako
+  2026-08-24 15:11:47 | Castrop
+  2026-08-24 16:04:00 | Hübers
+  2026-08-25 01:34:07 | Arévalo
+
+--- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
+  2026-08-25 03:51:36 | Osterhage
+  2026-08-25 05:12:10 | Arrhov
+  2026-08-25 05:12:10 | Führich
+  2026-08-25 05:12:10 | Köhn <-- SKIP (KÜRZLICH GEKAUFT)
+  2026-08-25 07:46:41 | Futkeu <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
+  2026-08-25 07:46:41 | Koné
+  2026-08-25 19:44:44 | Philippe
+  2026-08-25 20:56:04 | Batz <-- SKIP (KÜRZLICH GEKAUFT)
+  2026-08-26 03:57:31 | Kolke <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
+  2026-08-26 03:57:31 | Schlager
+
