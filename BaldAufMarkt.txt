@@ -1,31 +1,31 @@
 ==================================================
  VERKAUF AN DEN MARKT (VERLAUF)
- REFERENZ: Rots (2026-11-22 13:21:52) [Transactionen.txt]
+ REFERENZ: Capaldo (2026-11-24 21:44:39) [Transactionen.txt]
 ==================================================
 
 --- 10 Spieler davor (historisch) ---
-  2026-11-20 20:44:26 | Baku
-  2026-11-20 21:05:50 | Tiago Tomás
-  2026-11-20 21:17:12 | Gomis
-  2026-11-20 23:25:16 | Lynen
-  2026-11-21 12:41:05 | Kane
-  2026-11-21 16:41:12 | Boniface
-  2026-11-21 18:26:29 | Kabak
   2026-11-21 19:04:14 | Höler
   2026-11-22 08:27:09 | Spalt
   2026-11-22 12:19:17 | Müller
-
---- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
-  2026-11-22 23:01:23 | Adeline <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
-  2026-11-22 23:01:35 | Hollerbach <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
+  2026-11-22 13:21:52 | Rots
+  2026-11-22 23:01:23 | Adeline
+  2026-11-22 23:01:35 | Hollerbach
   2026-11-23 12:12:56 | Muheim
   2026-11-23 15:47:56 | Dinkçi
   2026-11-23 18:51:14 | Michel
   2026-11-24 19:51:23 | Grüll
-  2026-11-24 21:44:39 | Capaldo
+
+--- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
   2026-11-25 06:02:47 | Nebel
   2026-11-25 17:36:51 | Zimmerschied
   2026-11-25 18:01:07 | Røssing-Lelesiit
+  2026-11-26 10:40:16 | Sylla
+  2026-11-26 15:53:31 | Grüll
+  2026-11-26 23:12:27 | Bensebaini
+  2026-11-26 23:14:36 | Königsdörffer
+  2026-11-27 14:54:59 | Burger
+  2026-11-27 15:56:51 | Badé
+  2026-11-27 16:18:37 | Musiala
 
 
-=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Kristof' nicht in ÜberMarktGelaufen.txt gefunden. ===
+=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Kömür' nicht in ÜberMarktGelaufen.txt gefunden. ===
