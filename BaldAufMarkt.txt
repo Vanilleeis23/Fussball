@@ -1,10 +1,9 @@
 ==================================================
  VERKAUF AN DEN MARKT (VERLAUF)
- REFERENZ: Königsdörffer (2026-11-26 23:14:36) [Transactionen.txt]
+ REFERENZ: Burger (2026-11-27 14:54:59) [Transactionen.txt]
 ==================================================
 
 --- 10 Spieler davor (historisch) ---
-  2026-11-23 15:47:56 | Dinkçi
   2026-11-23 18:51:14 | Michel
   2026-11-24 19:51:23 | Grüll
   2026-11-24 21:44:39 | Capaldo
@@ -14,9 +13,9 @@
   2026-11-26 10:40:16 | Sylla
   2026-11-26 15:53:31 | Grüll
   2026-11-26 23:12:27 | Bensebaini
+  2026-11-26 23:14:36 | Königsdörffer
 
 --- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
-  2026-11-27 14:54:59 | Burger
   2026-11-27 15:56:51 | Badé
   2026-11-27 16:18:37 | Musiala
   2026-11-27 17:05:25 | Andrich
@@ -26,34 +25,7 @@
   2026-11-27 21:25:14 | Vušković
   2026-11-27 21:25:18 | Karazor
   2026-11-28 22:53:09 | Pejčinović
+  2026-11-29 08:29:51 | Weiser
 
 
-==================================================
- ÜBER DEN MARKT GELAUFEN (VERLAUF)
- REFERENZ: Condé (2026-12-13 02:41:14) [ÜberMarktGelaufen.txt]
-==================================================
-
---- 10 Spieler davor (historisch) ---
-  2026-08-25 05:12:10 | Köhn
-  2026-08-25 07:46:41 | Futkeu
-  2026-08-25 07:46:41 | Koné
-  2026-08-25 19:44:44 | Philippe
-  2026-08-25 20:56:04 | Batz
-  2026-08-26 03:57:31 | Kolke
-  2026-08-26 03:57:31 | Schlager
-  2026-08-26 03:57:31 | Waldschmidt
-  2026-08-26 09:58:07 | Jovanovic
-  2026-08-26 09:58:07 | Stergiou
-
---- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
-  2026-08-26 17:53:11 | Agu
-  2026-08-27 01:31:09 | Ayhan <-- SKIP (KÜRZLICH GEKAUFT)
-  2026-08-27 01:31:09 | Trimmel
-  2026-08-27 05:17:39 | Krattenmacher
-  2026-08-27 05:17:39 | Okon-Engstler <-- SKIP (KÜRZLICH GEKAUFT)
-  2026-08-27 05:17:39 | Pfeiffer
-  2026-08-27 05:17:39 | Terrier
-  2026-08-27 11:46:27 | Kawasaki <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
-  2026-08-27 11:46:27 | Stiller
-  2026-08-27 11:46:27 | Zimmerschied
-
+=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Torunarigha' nicht in ÜberMarktGelaufen.txt gefunden. ===
