@@ -1,31 +1,31 @@
 ==================================================
  VERKAUF AN DEN MARKT (VERLAUF)
- REFERENZ: Burger (2026-11-27 14:54:59) [Transactionen.txt]
+ REFERENZ: Vušković (2026-11-27 21:25:14) [Transactionen.txt]
 ==================================================
 
 --- 10 Spieler davor (historisch) ---
-  2026-11-23 18:51:14 | Michel
-  2026-11-24 19:51:23 | Grüll
-  2026-11-24 21:44:39 | Capaldo
-  2026-11-25 06:02:47 | Nebel
-  2026-11-25 17:36:51 | Zimmerschied
-  2026-11-25 18:01:07 | Røssing-Lelesiit
-  2026-11-26 10:40:16 | Sylla
   2026-11-26 15:53:31 | Grüll
   2026-11-26 23:12:27 | Bensebaini
   2026-11-26 23:14:36 | Königsdörffer
-
---- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
+  2026-11-27 14:54:59 | Burger
   2026-11-27 15:56:51 | Badé
   2026-11-27 16:18:37 | Musiala
   2026-11-27 17:05:25 | Andrich
   2026-11-27 17:50:34 | Castello Jr.
   2026-11-27 20:36:36 | Maina
   2026-11-27 21:06:24 | Sauer
-  2026-11-27 21:25:14 | Vušković
+
+--- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
   2026-11-27 21:25:18 | Karazor
   2026-11-28 22:53:09 | Pejčinović
   2026-11-29 08:29:51 | Weiser
+  2026-11-29 16:33:11 | Kimmich
+  2026-11-29 23:07:24 | Potulski
+  2026-11-29 23:07:28 | Ryerson
+  2026-11-30 19:27:57 | Behrens
+  2026-11-30 22:46:09 | Becker
+  2026-11-30 23:22:51 | Schäfer
+  2026-12-01 09:14:14 | Lemperle
 
 
-=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Torunarigha' nicht in ÜberMarktGelaufen.txt gefunden. ===
+=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Vušković' nicht in ÜberMarktGelaufen.txt gefunden. ===
