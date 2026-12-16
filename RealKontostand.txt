@@ -1,13 +1,13 @@
 Summen pro Nutzer (absteigend sortiert):
 
 Vincent : 77.852.061 € (Kontostand: 77.852.061 €, Spieler auf dem Markt: 0 €)
-Philipp : 42.426.367 € (Kontostand: 42.426.367 €, Spieler auf dem Markt: 0 €)
-Braunbär7 : 42.132.811 € (Kontostand: 3.580.994 €, Spieler auf dem Markt: 38.551.817 €)
+Braunbär7 : 51.733.301 € (Kontostand: 13.181.484 €, Spieler auf dem Markt: 38.551.817 €)
 Vanilleeis23 : 33.445.840 € (Kontostand: 7.937.822 €, Spieler auf dem Markt: 25.508.018 €)
 Sascha187 : 30.983.965 € (Kontostand: -5.997.598 €, Spieler auf dem Markt: 36.981.563 €)
 Timo Kramer : 28.827.453 € (Kontostand: -13.219.904 €, Spieler auf dem Markt: 42.047.357 €)
 Joel : 24.521.206 € (Kontostand: 24.521.206 €, Spieler auf dem Markt: 0 €)
-CoachLeisi : 16.791.777 € (Kontostand: 13.453.376 €, Spieler auf dem Markt: 3.338.401 €)
+Philipp : 20.819.013 € (Kontostand: 20.819.013 €, Spieler auf dem Markt: 0 €)
+Robinho : 14.759.410 € (Kontostand: 5.620.828 €, Spieler auf dem Markt: 9.138.582 €)
 Julian : 9.342.992 € (Kontostand: 8.842.992 €, Spieler auf dem Markt: 500.000 €)
-Robinho : 7.786.030 € (Kontostand: 5.620.828 €, Spieler auf dem Markt: 2.165.202 €)
 MirkoHengst : 4.130.307 € (Kontostand: 4.130.307 €, Spieler auf dem Markt: 0 €)
+CoachLeisi : -908.223 € (Kontostand: -4.246.624 €, Spieler auf dem Markt: 3.338.401 €)

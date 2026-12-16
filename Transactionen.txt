@@ -1,3 +1,7 @@
+[{"slr": "Braunbär7"}, {"pn": "Aouchiche"}, {"trp": 9600490}, {"dt": "2026-12-16T14:20:34Z"}]
+[{"byr": "CoachLeisi"}, {"pn": "Daghim"}, {"trp": 17700000}, {"dt": "2026-12-16T13:59:55Z"}]
+[{"byr": "Philipp"}, {"pn": "Götze"}, {"trp": 5538355}, {"dt": "2026-12-16T11:03:14Z"}]
+[{"byr": "Philipp"}, {"pn": "Meyer"}, {"trp": 16068999}, {"dt": "2026-12-16T09:38:56Z"}]
 [{"slr": "Timo Kramer "}, {"pn": "Leweling"}, {"trp": 13195479}, {"dt": "2026-12-15T21:59:07Z"}]
 [{"byr": "Robinho"}, {"pn": "Vušković"}, {"trp": 18400000}, {"dt": "2026-12-15T20:13:53Z"}]
 [{"byr": "Vanilleeis23"}, {"pn": "Maina"}, {"trp": 10365248}, {"dt": "2026-12-15T20:12:52Z"}]

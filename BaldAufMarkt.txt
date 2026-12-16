@@ -17,7 +17,7 @@
 
 --- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
   2026-11-30 19:27:57 | Behrens
-  2026-11-30 22:46:09 | Becker <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
+  2026-11-30 22:46:09 | Becker
   2026-11-30 23:22:51 | Schäfer
   2026-12-01 09:14:14 | Lemperle
   2026-12-02 06:29:37 | Ljubičić
@@ -28,4 +28,4 @@
   2026-12-02 22:19:25 | Friedrich
 
 
-=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Ryerson' nicht in ÜberMarktGelaufen.txt gefunden. ===
+=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Maloney' nicht in ÜberMarktGelaufen.txt gefunden. ===
