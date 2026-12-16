@@ -1,13 +1,3 @@
-Becker | 1,749,996 € | Market | 2026-12-16 05:45:12
-Müller | 500,000 € | Market | 2026-12-16 07:45:07
-Boniface | 500,000 € | Market | 2026-12-16 07:57:52
-De Cat | 500,000 € | Market | 2026-12-16 08:03:45
-Andrich | 2,672,578 € | Market | 2026-12-16 08:16:14
-Meyer | 2,338,129 € | Market | 2026-12-16 08:38:43
-Götze | 2,838,347 € | Market | 2026-12-16 10:02:51
-Sabitzer | 3,061,294 € | Market | 2026-12-16 10:53:56
-Tanaka | 2,730,620 € | Market | 2026-12-16 10:56:17
-Daghim | 13,230,873 € | Market | 2026-12-16 12:59:49
 Campbell | 2,865,895 € | Market | 2026-12-16 13:37:50
 Lochoshvili | 4,052,294 € | Market | 2026-12-16 16:00:52
 Ryerson | 13,920,679 € | Market | 2026-12-16 17:26:13
@@ -16,10 +6,16 @@ Hashioka | 500,000 € | Market | 2026-12-16 23:13:09
 Erevbenagie | 1,197,048 € | Market | 2026-12-17 00:57:52
 Pejčinović | 5,378,622 € | Market | 2026-12-17 05:23:12
 Awortwie-Grant | 500,000 € | Market | 2026-12-17 06:16:59
+Dina Ebimbe | 1,994,861 € | Market | 2026-12-17 07:19:51
 Machino | 4,445,011 € | Market | 2026-12-17 07:33:37
 Maluze | 7,744,299 € | Market | 2026-12-17 09:04:15
 Hübers | 500,000 € | Market | 2026-12-17 09:49:07
+Maloney | 500,000 € | Market | 2026-12-17 09:52:49
+El-Faouzi | 5,868,836 € | Market | 2026-12-17 10:26:48
+Zingerle | 500,000 € | Market | 2026-12-17 10:44:10
 Weiser | 4,022,587 € | Market | 2026-12-17 12:41:16
+Michel | 500,000 € | Market | 2026-12-17 15:20:15
+Onyeka | 8,168,035 € | Market | 2026-12-18 00:06:03
 Eggestein | 25,508,018 € | Vanilleeis23 | Kein Ablaufdatum
 Anton | 36,981,563 € | Sascha187 | Kein Ablaufdatum
 Nkunku | 30,347,982 € | Braunbär7 | Kein Ablaufdatum
@@ -30,3 +26,4 @@ Kristof | 9,727,116 € | Timo Kramer  | Kein Ablaufdatum
 Grüll | 20,735,176 € | Timo Kramer  | Kein Ablaufdatum
 Jaquez | 8,203,835 € | Braunbär7 | Kein Ablaufdatum
 Irié | 3,338,401 € | CoachLeisi | Kein Ablaufdatum
+Adeline | 6,973,380 € | Robinho | Kein Ablaufdatum
