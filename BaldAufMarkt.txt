@@ -1,12 +1,9 @@
 ==================================================
  VERKAUF AN DEN MARKT (VERLAUF)
- REFERENZ: Weiser (2026-11-29 08:29:51) [Transactionen.txt]
+ REFERENZ: Ryerson (2026-11-29 23:07:28) [Transactionen.txt]
 ==================================================
 
 --- 10 Spieler davor (historisch) ---
-  2026-11-27 14:54:59 | Burger
-  2026-11-27 15:56:51 | Badé
-  2026-11-27 16:18:37 | Musiala
   2026-11-27 17:05:25 | Andrich
   2026-11-27 17:50:34 | Castello Jr.
   2026-11-27 20:36:36 | Maina
@@ -14,11 +11,11 @@
   2026-11-27 21:25:14 | Vušković
   2026-11-27 21:25:18 | Karazor
   2026-11-28 22:53:09 | Pejčinović
-
---- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
+  2026-11-29 08:29:51 | Weiser
   2026-11-29 16:33:11 | Kimmich
   2026-11-29 23:07:24 | Potulski
-  2026-11-29 23:07:28 | Ryerson
+
+--- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
   2026-11-30 19:27:57 | Behrens
   2026-11-30 22:46:09 | Becker <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
   2026-11-30 23:22:51 | Schäfer
@@ -26,6 +23,9 @@
   2026-12-02 06:29:37 | Ljubičić
   2026-12-02 10:58:24 | Chukwuemeka
   2026-12-02 10:58:27 | Suzuki
+  2026-12-02 14:52:21 | Schnitzer
+  2026-12-02 22:19:08 | Karetsas
+  2026-12-02 22:19:25 | Friedrich
 
 
-=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Machino' nicht in ÜberMarktGelaufen.txt gefunden. ===
+=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Ryerson' nicht in ÜberMarktGelaufen.txt gefunden. ===

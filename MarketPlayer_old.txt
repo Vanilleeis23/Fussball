@@ -1,32 +1,32 @@
-Burger | 10,841,277 € | Market | 2026-12-15 06:25:36
-Sauer | 1,401,868 € | Market | 2026-12-15 06:57:04
-Guiu | 500,000 € | Market | 2026-12-15 07:51:42
-Pfeiffer | 500,000 € | Market | 2026-12-15 07:56:00
-Prates | 500,000 € | Market | 2026-12-15 08:50:12
-Torunarigha | 2,076,479 € | Market | 2026-12-15 09:15:19
-Huth | 500,000 € | Market | 2026-12-15 09:43:32
-Grüll | 20,627,498 € | Market | 2026-12-15 11:39:57
-Hofmann | 2,870,246 € | Market | 2026-12-15 11:43:40
-Karazor | 4,707,632 € | Market | 2026-12-15 17:08:45
-Badé | 6,748,938 € | Market | 2026-12-15 18:20:38
-Maina | 8,198,796 € | Market | 2026-12-15 19:12:29
-Vušković | 10,474,524 € | Market | 2026-12-15 19:13:32
-Musah | 500,000 € | Market | 2026-12-15 23:54:54
-Schmetgens | 4,703,582 € | Market | 2026-12-16 02:37:04
-Stange | 701,640 € | Market | 2026-12-16 04:28:02
+Schmetgens | 4,754,993 € | Market | 2026-12-16 02:37:04
+Stange | 840,046 € | Market | 2026-12-16 04:28:02
+Becker | 1,749,996 € | Market | 2026-12-16 05:45:12
+Müller | 500,000 € | Market | 2026-12-16 07:45:07
 Boniface | 500,000 € | Market | 2026-12-16 07:57:52
 De Cat | 500,000 € | Market | 2026-12-16 08:03:45
-Meyer | 1,908,083 € | Market | 2026-12-16 08:38:43
-Götze | 2,700,095 € | Market | 2026-12-16 10:02:51
-Sabitzer | 3,182,454 € | Market | 2026-12-16 10:53:56
-Gregoritsch | 19,985,256 € | Robinho | Kein Ablaufdatum
-Kleindienst | 6,209,053 € | Vanilleeis23 | Kein Ablaufdatum
-Eggestein | 25,452,281 € | Vanilleeis23 | Kein Ablaufdatum
-Prömel | 15,918,005 € | Joel | Kein Ablaufdatum
-Anton | 36,966,315 € | Sascha187 | Kein Ablaufdatum
-Nartey | 4,369,408 € | Vanilleeis23 | Kein Ablaufdatum
-Nkunku | 30,337,221 € | Braunbär7 | Kein Ablaufdatum
-Kemlein | 623,359 € | Julian | Kein Ablaufdatum
-Kömür | 1,924,749 € | Robinho | Kein Ablaufdatum
-Kristof | 9,525,451 € | Timo Kramer  | Kein Ablaufdatum
-Jaquez | 7,993,765 € | Braunbär7 | Kein Ablaufdatum
+Andrich | 2,672,578 € | Market | 2026-12-16 08:16:14
+Meyer | 2,338,129 € | Market | 2026-12-16 08:38:43
+Götze | 2,838,347 € | Market | 2026-12-16 10:02:51
+Sabitzer | 3,061,294 € | Market | 2026-12-16 10:53:56
+Tanaka | 2,730,620 € | Market | 2026-12-16 10:56:17
+Daghim | 13,230,873 € | Market | 2026-12-16 12:59:49
+Campbell | 2,865,895 € | Market | 2026-12-16 13:37:50
+Lochoshvili | 4,052,294 € | Market | 2026-12-16 16:00:52
+Sakar | 500,000 € | Market | 2026-12-16 20:39:00
+Hashioka | 500,000 € | Market | 2026-12-16 23:13:09
+Erevbenagie | 1,197,048 € | Market | 2026-12-17 00:57:52
+Pejčinović | 5,378,622 € | Market | 2026-12-17 05:23:12
+Awortwie-Grant | 500,000 € | Market | 2026-12-17 06:16:59
+Machino | 4,445,011 € | Market | 2026-12-17 07:33:37
+Maluze | 7,744,299 € | Market | 2026-12-17 09:04:15
+Weiser | 4,022,587 € | Market | 2026-12-17 12:41:16
+Eggestein | 25,508,018 € | Vanilleeis23 | Kein Ablaufdatum
+Anton | 36,981,563 € | Sascha187 | Kein Ablaufdatum
+Nkunku | 30,347,982 € | Braunbär7 | Kein Ablaufdatum
+Dinkçi | 11,585,065 € | Timo Kramer  | Kein Ablaufdatum
+Kemlein | 500,000 € | Julian | Kein Ablaufdatum
+Kömür | 2,165,202 € | Robinho | Kein Ablaufdatum
+Kristof | 9,727,116 € | Timo Kramer  | Kein Ablaufdatum
+Grüll | 20,735,176 € | Timo Kramer  | Kein Ablaufdatum
+Jaquez | 8,203,835 € | Braunbär7 | Kein Ablaufdatum
+Irié | 3,338,401 € | CoachLeisi | Kein Ablaufdatum
