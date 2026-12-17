@@ -1,20 +1,23 @@
-Weiser | 3,897,113 € | Market | 2026-12-17 12:41:17
-Adam | 500,000 € | Market | 2026-12-17 14:07:52
-Dahmen | 14,922,879 € | Market | 2026-12-17 14:57:38
-Michel | 500,000 € | Market | 2026-12-17 15:20:16
-Kinzig | 500,000 € | Market | 2026-12-17 18:01:50
-Hajdari | 500,000 € | Market | 2026-12-17 20:39:54
-Mensah | 500,000 € | Market | 2026-12-17 22:08:44
-Saibari | 5,160,670 € | Market | 2026-12-17 23:07:55
-Jatta | 500,000 € | Market | 2026-12-17 23:17:56
-Onyeka | 8,508,914 € | Market | 2026-12-18 00:06:04
-Moffi | 1,789,847 € | Market | 2026-12-18 03:45:26
-Kimmich | 53,329,297 € | Market | 2026-12-18 04:27:34
-Behrens | 14,918,276 € | Market | 2026-12-18 05:58:58
-Duric | 500,000 € | Market | 2026-12-18 08:24:48
-Schäfer | 4,226,430 € | Market | 2026-12-18 20:04:23
-Neuer | 1,103,481 € | Market | 2026-12-18 21:24:22
-Van den Bosch | 5,826,485 € | Market | 2026-12-18 22:00:38
+Kinzig | 500,000 € | Market | 2026-12-17 18:01:49
+Hajdari | 500,000 € | Market | 2026-12-17 20:39:53
+Mensah | 500,000 € | Market | 2026-12-17 22:08:43
+Saibari | 5,160,670 € | Market | 2026-12-17 23:07:54
+Jatta | 500,000 € | Market | 2026-12-17 23:17:55
+Onyeka | 8,508,914 € | Market | 2026-12-18 00:06:03
+Futkeu | 6,651,689 € | Market | 2026-12-18 03:18:21
+Moffi | 1,789,847 € | Market | 2026-12-18 03:45:25
+Kimmich | 53,329,297 € | Market | 2026-12-18 04:27:33
+Lemperle | 6,405,342 € | Market | 2026-12-18 05:52:22
+Behrens | 14,918,276 € | Market | 2026-12-18 05:58:57
+Duric | 500,000 € | Market | 2026-12-18 08:24:47
+Martel | 4,815,481 € | Market | 2026-12-18 15:19:30
+Katic | 14,045,598 € | Market | 2026-12-18 16:34:38
+Ribeiro | 2,204,301 € | Market | 2026-12-18 18:24:25
+Schäfer | 4,226,430 € | Market | 2026-12-18 20:04:22
+Neuer | 1,103,481 € | Market | 2026-12-18 21:24:21
+Van den Bosch | 5,826,485 € | Market | 2026-12-18 22:00:37
+Sticker | 500,000 € | Market | 2026-12-19 14:27:51
+Karius | 16,497,881 € | Vanilleeis23 | Kein Ablaufdatum
 Eggestein | 25,556,126 € | Vanilleeis23 | Kein Ablaufdatum
 Nkunku | 30,351,643 € | Braunbär7 | Kein Ablaufdatum
 Dinkçi | 11,598,388 € | Timo Kramer  | Kein Ablaufdatum
@@ -22,6 +25,5 @@ Kemlein | 500,000 € | Julian | Kein Ablaufdatum
 Kömür | 2,318,562 € | Robinho | Kein Ablaufdatum
 Kristof | 9,925,108 € | Timo Kramer  | Kein Ablaufdatum
 Grüll | 20,825,650 € | Timo Kramer  | Kein Ablaufdatum
-Sylla | 2,639,953 € | Vanilleeis23 | Kein Ablaufdatum
 Jaquez | 8,335,141 € | Braunbär7 | Kein Ablaufdatum
 Adeline | 7,021,216 € | Robinho | Kein Ablaufdatum

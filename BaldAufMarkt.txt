@@ -1,59 +1,59 @@
 ==================================================
  VERKAUF AN DEN MARKT (VERLAUF)
- REFERENZ: Kimmich (2026-11-29 16:33:11) [Transactionen.txt]
+ REFERENZ: Lemperle (2026-12-01 09:14:14) [Transactionen.txt]
 ==================================================
 
 --- 10 Spieler davor (historisch) ---
-  2026-11-27 15:56:51 | Badé
-  2026-11-27 16:18:37 | Musiala
-  2026-11-27 17:05:25 | Andrich
-  2026-11-27 17:50:34 | Castello Jr.
-  2026-11-27 20:36:36 | Maina
-  2026-11-27 21:06:24 | Sauer
   2026-11-27 21:25:14 | Vušković
   2026-11-27 21:25:18 | Karazor
   2026-11-28 22:53:09 | Pejčinović
   2026-11-29 08:29:51 | Weiser
-
---- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
+  2026-11-29 16:33:11 | Kimmich
   2026-11-29 23:07:24 | Potulski
   2026-11-29 23:07:28 | Ryerson
-  2026-11-30 19:27:57 | Behrens <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
+  2026-11-30 19:27:57 | Behrens
   2026-11-30 22:46:09 | Becker
-  2026-11-30 23:22:51 | Schäfer <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
-  2026-12-01 09:14:14 | Lemperle
+  2026-11-30 23:22:51 | Schäfer
+
+--- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
   2026-12-02 06:29:37 | Ljubičić
   2026-12-02 10:58:24 | Chukwuemeka
   2026-12-02 10:58:27 | Suzuki
   2026-12-02 14:52:21 | Schnitzer
+  2026-12-02 22:19:08 | Karetsas
+  2026-12-02 22:19:25 | Friedrich
+  2026-12-02 22:44:10 | Chiarodia
+  2026-12-02 22:53:29 | Deman
+  2026-12-02 23:43:00 | Kuruçay
+  2026-12-02 23:43:20 | Becker
 
 
 ==================================================
  ÜBER DEN MARKT GELAUFEN (VERLAUF)
- REFERENZ: Moffi (2026-12-17 08:50:25) [ÜberMarktGelaufen.txt]
+ REFERENZ: Sticker (2026-12-17 15:23:51) [ÜberMarktGelaufen.txt]
 ==================================================
 
 --- 10 Spieler davor (historisch) ---
-  2026-08-27 11:46:27 | Zimmerschied
-  2026-08-27 20:44:25 | Andrés
-  2026-08-28 07:23:02 | Yamamoto
-  2026-08-28 10:15:24 | Simpson-Pusey
-  2026-08-28 10:56:18 | Irié
-  2026-08-28 13:53:47 | Querfeld
-  2026-08-28 20:40:28 | Leweling
-  2026-08-28 20:40:28 | Ljubičić
-  2026-08-29 04:10:26 | Adam
-  2026-08-29 07:11:58 | Collins
+  2026-09-23 02:31:35 | Poreba
+  2026-09-23 12:01:25 | Kobel
+  2026-09-23 13:34:07 | Demirović
+  2026-09-24 01:40:49 | Džeko
+  2026-09-24 10:38:16 | Undav
+  2026-09-24 11:59:34 | Konstantelias
+  2026-09-24 17:04:47 | Schmahl
+  2026-09-25 08:49:20 | Stanišić
+  2026-09-25 08:49:20 | Upamecano
+  2026-09-25 08:49:20 | Wisbereit
 
 --- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
-  2026-08-29 20:27:54 | Quansah
-  2026-08-29 23:43:09 | Nsoki
-  2026-08-29 23:43:09 | Seol
-  2026-08-30 08:38:25 | Karius
-  2026-08-30 08:38:25 | Van den Bosch <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
-  2026-08-30 09:30:45 | Khedira
-  2026-08-30 14:52:53 | Duric <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
-  2026-08-30 14:52:53 | Schubert
-  2026-08-30 23:04:05 | Rômulo
-  2026-08-31 07:32:40 | Ogundu
+  2026-09-26 00:18:53 | Laimer
+  2026-09-26 09:39:29 | Meyer <-- SKIP (KÜRZLICH GEKAUFT)
+  2026-09-26 09:39:29 | Santos
+  2026-09-26 15:04:17 | Badé
+  2026-09-26 19:09:29 | Klaus
+  2026-09-27 10:48:58 | Siebeking <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
+  2026-09-28 00:09:35 | Darvich
+  2026-09-28 00:09:35 | Heskey
+  2026-09-28 00:09:35 | Rothe
+  2026-09-28 23:59:35 | Adeline <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN, KÜRZLICH GEKAUFT)
 
