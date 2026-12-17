@@ -1,6 +1,3 @@
-Hashioka | 500,000 € | Market | 2026-12-16 23:13:09
-Erevbenagie | 1,058,555 € | Market | 2026-12-17 00:57:52
-Potulski | 4,319,775 € | Market | 2026-12-17 02:28:53
 Pejčinović | 5,470,213 € | Market | 2026-12-17 05:23:12
 Awortwie-Grant | 500,000 € | Market | 2026-12-17 06:16:59
 Dina Ebimbe | 1,857,928 € | Market | 2026-12-17 07:19:51
@@ -20,6 +17,9 @@ Mensah | 500,000 € | Market | 2026-12-17 22:08:43
 Saibari | 5,160,670 € | Market | 2026-12-17 23:07:54
 Onyeka | 8,508,914 € | Market | 2026-12-18 00:06:03
 Behrens | 14,918,276 € | Market | 2026-12-18 05:58:57
+Duric | 500,000 € | Market | 2026-12-18 08:24:47
+Schäfer | 4,226,430 € | Market | 2026-12-18 20:04:22
+Neuer | 1,103,481 € | Market | 2026-12-18 21:24:21
 Eggestein | 25,556,126 € | Vanilleeis23 | Kein Ablaufdatum
 Anton | 36,993,736 € | Sascha187 | Kein Ablaufdatum
 Nkunku | 30,351,643 € | Braunbär7 | Kein Ablaufdatum

@@ -1,30 +1,33 @@
-Sakar | 500,000 € | Market | 2026-12-16 20:39:01
-Hashioka | 500,000 € | Market | 2026-12-16 23:13:10
-Erevbenagie | 1,197,048 € | Market | 2026-12-17 00:57:53
-Potulski | 4,450,497 € | Market | 2026-12-17 02:28:54
-Pejčinović | 5,378,622 € | Market | 2026-12-17 05:23:13
-Awortwie-Grant | 500,000 € | Market | 2026-12-17 06:17:00
-Dina Ebimbe | 1,994,861 € | Market | 2026-12-17 07:19:52
-Machino | 4,445,011 € | Market | 2026-12-17 07:33:38
-Maluze | 7,744,299 € | Market | 2026-12-17 09:04:16
-Hübers | 500,000 € | Market | 2026-12-17 09:49:08
-Maloney | 500,000 € | Market | 2026-12-17 09:52:50
-Skarke | 500,000 € | Market | 2026-12-17 10:14:50
-El-Faouzi | 5,868,836 € | Market | 2026-12-17 10:26:49
-Zingerle | 500,000 € | Market | 2026-12-17 10:44:11
-Weiser | 4,022,587 € | Market | 2026-12-17 12:41:17
-Adam | 500,000 € | Market | 2026-12-17 14:07:52
-Michel | 500,000 € | Market | 2026-12-17 15:20:16
-Mensah | 500,000 € | Market | 2026-12-17 22:08:44
-Onyeka | 8,168,035 € | Market | 2026-12-18 00:06:04
-Eggestein | 25,508,018 € | Vanilleeis23 | Kein Ablaufdatum
-Anton | 36,981,563 € | Sascha187 | Kein Ablaufdatum
-Nkunku | 30,347,982 € | Braunbär7 | Kein Ablaufdatum
-Dinkçi | 11,585,065 € | Timo Kramer  | Kein Ablaufdatum
+Hashioka | 500,000 € | Market | 2026-12-16 23:13:09
+Erevbenagie | 1,058,555 € | Market | 2026-12-17 00:57:52
+Potulski | 4,319,775 € | Market | 2026-12-17 02:28:53
+Pejčinović | 5,470,213 € | Market | 2026-12-17 05:23:12
+Awortwie-Grant | 500,000 € | Market | 2026-12-17 06:16:59
+Dina Ebimbe | 1,857,928 € | Market | 2026-12-17 07:19:51
+Machino | 4,344,344 € | Market | 2026-12-17 07:33:37
+Maluze | 8,138,670 € | Market | 2026-12-17 09:04:15
+Hübers | 500,000 € | Market | 2026-12-17 09:49:07
+Maloney | 500,000 € | Market | 2026-12-17 09:52:49
+Skarke | 500,000 € | Market | 2026-12-17 10:14:49
+El-Faouzi | 6,089,823 € | Market | 2026-12-17 10:26:48
+Zingerle | 500,000 € | Market | 2026-12-17 10:44:10
+Weiser | 3,897,113 € | Market | 2026-12-17 12:41:16
+Adam | 500,000 € | Market | 2026-12-17 14:07:51
+Dahmen | 14,922,879 € | Market | 2026-12-17 14:57:37
+Michel | 500,000 € | Market | 2026-12-17 15:20:15
+Kinzig | 500,000 € | Market | 2026-12-17 18:01:49
+Mensah | 500,000 € | Market | 2026-12-17 22:08:43
+Saibari | 5,160,670 € | Market | 2026-12-17 23:07:54
+Onyeka | 8,508,914 € | Market | 2026-12-18 00:06:03
+Behrens | 14,918,276 € | Market | 2026-12-18 05:58:57
+Eggestein | 25,556,126 € | Vanilleeis23 | Kein Ablaufdatum
+Anton | 36,993,736 € | Sascha187 | Kein Ablaufdatum
+Nkunku | 30,351,643 € | Braunbär7 | Kein Ablaufdatum
+Dinkçi | 11,598,388 € | Timo Kramer  | Kein Ablaufdatum
 Kemlein | 500,000 € | Julian | Kein Ablaufdatum
-Kömür | 2,165,202 € | Robinho | Kein Ablaufdatum
-Kristof | 9,727,116 € | Timo Kramer  | Kein Ablaufdatum
-Grüll | 20,735,176 € | Timo Kramer  | Kein Ablaufdatum
-Jaquez | 8,203,835 € | Braunbär7 | Kein Ablaufdatum
-Irié | 3,338,401 € | CoachLeisi | Kein Ablaufdatum
-Adeline | 6,973,380 € | Robinho | Kein Ablaufdatum
+Kömür | 2,318,562 € | Robinho | Kein Ablaufdatum
+Kristof | 9,925,108 € | Timo Kramer  | Kein Ablaufdatum
+Grüll | 20,825,650 € | Timo Kramer  | Kein Ablaufdatum
+Sylla | 2,639,953 € | Vanilleeis23 | Kein Ablaufdatum
+Jaquez | 8,335,141 € | Braunbär7 | Kein Ablaufdatum
+Adeline | 7,021,216 € | Robinho | Kein Ablaufdatum
