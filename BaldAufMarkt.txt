@@ -1,21 +1,10 @@
 ==================================================
  VERKAUF AN DEN MARKT (VERLAUF)
- REFERENZ: Lemperle (2026-12-01 09:14:14) [Transactionen.txt]
+ REFERENZ: Becker (2026-12-02 23:43:20) [Transactionen.txt]
 ==================================================
 
 --- 10 Spieler davor (historisch) ---
-  2026-11-27 21:25:14 | Vušković
-  2026-11-27 21:25:18 | Karazor
-  2026-11-28 22:53:09 | Pejčinović
-  2026-11-29 08:29:51 | Weiser
-  2026-11-29 16:33:11 | Kimmich
-  2026-11-29 23:07:24 | Potulski
-  2026-11-29 23:07:28 | Ryerson
-  2026-11-30 19:27:57 | Behrens
-  2026-11-30 22:46:09 | Becker
-  2026-11-30 23:22:51 | Schäfer
-
---- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
+  2026-12-01 09:14:14 | Lemperle
   2026-12-02 06:29:37 | Ljubičić
   2026-12-02 10:58:24 | Chukwuemeka
   2026-12-02 10:58:27 | Suzuki
@@ -25,35 +14,18 @@
   2026-12-02 22:44:10 | Chiarodia
   2026-12-02 22:53:29 | Deman
   2026-12-02 23:43:00 | Kuruçay
-  2026-12-02 23:43:20 | Becker
-
-
-==================================================
- ÜBER DEN MARKT GELAUFEN (VERLAUF)
- REFERENZ: Sticker (2026-12-17 15:23:51) [ÜberMarktGelaufen.txt]
-==================================================
-
---- 10 Spieler davor (historisch) ---
-  2026-09-23 02:31:35 | Poreba
-  2026-09-23 12:01:25 | Kobel
-  2026-09-23 13:34:07 | Demirović
-  2026-09-24 01:40:49 | Džeko
-  2026-09-24 10:38:16 | Undav
-  2026-09-24 11:59:34 | Konstantelias
-  2026-09-24 17:04:47 | Schmahl
-  2026-09-25 08:49:20 | Stanišić
-  2026-09-25 08:49:20 | Upamecano
-  2026-09-25 08:49:20 | Wisbereit
 
 --- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
-  2026-09-26 00:18:53 | Laimer
-  2026-09-26 09:39:29 | Meyer <-- SKIP (KÜRZLICH GEKAUFT)
-  2026-09-26 09:39:29 | Santos
-  2026-09-26 15:04:17 | Badé
-  2026-09-26 19:09:29 | Klaus
-  2026-09-27 10:48:58 | Siebeking <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
-  2026-09-28 00:09:35 | Darvich
-  2026-09-28 00:09:35 | Heskey
-  2026-09-28 00:09:35 | Rothe
-  2026-09-28 23:59:35 | Adeline <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN, KÜRZLICH GEKAUFT)
+  2026-12-03 00:07:09 | Stanišić
+  2026-12-03 03:18:15 | Tella
+  2026-12-03 09:21:27 | Boey
+  2026-12-03 13:12:31 | Chabot
+  2026-12-03 14:25:42 | Baack
+  2026-12-03 16:03:30 | Banzuzi
+  2026-12-04 02:10:27 | Seol
+  2026-12-04 10:09:50 | Flekken
+  2026-12-04 10:21:29 | Gyamerah
+  2026-12-04 10:21:32 | Rönnow
 
+
+=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Ben Seghir' nicht in ÜberMarktGelaufen.txt gefunden. ===
