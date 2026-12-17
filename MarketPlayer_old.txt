@@ -1,24 +1,21 @@
-Maluze | 8,138,670 € | Market | 2026-12-17 09:04:14
-Hübers | 500,000 € | Market | 2026-12-17 09:49:06
-Maloney | 500,000 € | Market | 2026-12-17 09:52:48
-Skarke | 500,000 € | Market | 2026-12-17 10:14:48
-El-Faouzi | 6,089,823 € | Market | 2026-12-17 10:26:47
-Zingerle | 500,000 € | Market | 2026-12-17 10:44:09
-Weiser | 3,897,113 € | Market | 2026-12-17 12:41:15
-Adam | 500,000 € | Market | 2026-12-17 14:07:50
-Dahmen | 14,922,879 € | Market | 2026-12-17 14:57:36
-Michel | 500,000 € | Market | 2026-12-17 15:20:14
-Kinzig | 500,000 € | Market | 2026-12-17 18:01:48
-Hajdari | 500,000 € | Market | 2026-12-17 20:39:52
-Mensah | 500,000 € | Market | 2026-12-17 22:08:42
-Saibari | 5,160,670 € | Market | 2026-12-17 23:07:53
-Jatta | 500,000 € | Market | 2026-12-17 23:17:54
-Onyeka | 8,508,914 € | Market | 2026-12-18 00:06:02
-Behrens | 14,918,276 € | Market | 2026-12-18 05:58:56
-Duric | 500,000 € | Market | 2026-12-18 08:24:46
-Schäfer | 4,226,430 € | Market | 2026-12-18 20:04:21
-Neuer | 1,103,481 € | Market | 2026-12-18 21:24:20
-Van den Bosch | 5,826,485 € | Market | 2026-12-18 22:00:36
+Zingerle | 500,000 € | Market | 2026-12-17 10:44:10
+Weiser | 3,897,113 € | Market | 2026-12-17 12:41:16
+Adam | 500,000 € | Market | 2026-12-17 14:07:51
+Dahmen | 14,922,879 € | Market | 2026-12-17 14:57:37
+Michel | 500,000 € | Market | 2026-12-17 15:20:15
+Kinzig | 500,000 € | Market | 2026-12-17 18:01:49
+Hajdari | 500,000 € | Market | 2026-12-17 20:39:53
+Mensah | 500,000 € | Market | 2026-12-17 22:08:43
+Saibari | 5,160,670 € | Market | 2026-12-17 23:07:54
+Jatta | 500,000 € | Market | 2026-12-17 23:17:55
+Onyeka | 8,508,914 € | Market | 2026-12-18 00:06:03
+Moffi | 1,789,847 € | Market | 2026-12-18 03:45:25
+Kimmich | 53,329,297 € | Market | 2026-12-18 04:27:33
+Behrens | 14,918,276 € | Market | 2026-12-18 05:58:57
+Duric | 500,000 € | Market | 2026-12-18 08:24:47
+Schäfer | 4,226,430 € | Market | 2026-12-18 20:04:22
+Neuer | 1,103,481 € | Market | 2026-12-18 21:24:21
+Van den Bosch | 5,826,485 € | Market | 2026-12-18 22:00:37
 Eggestein | 25,556,126 € | Vanilleeis23 | Kein Ablaufdatum
 Nkunku | 30,351,643 € | Braunbär7 | Kein Ablaufdatum
 Dinkçi | 11,598,388 € | Timo Kramer  | Kein Ablaufdatum
