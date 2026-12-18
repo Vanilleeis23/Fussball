@@ -1,4 +1,3 @@
-Duric | 500,000 € | Market | 2026-12-18 08:24:47
 Fellhauer | 11,136,325 € | Market | 2026-12-18 15:02:22
 Martel | 4,899,591 € | Market | 2026-12-18 15:19:30
 Katic | 14,171,087 € | Market | 2026-12-18 16:34:38
@@ -16,20 +15,20 @@ Suzuki | 22,489,693 € | Market | 2026-12-19 04:46:37
 Ben Seghir | 500,000 € | Market | 2026-12-19 05:34:59
 Diehl | 500,000 € | Market | 2026-12-19 06:23:16
 Castro-Montes | 500,000 € | Market | 2026-12-19 06:25:21
+Tangvik | 500,000 € | Market | 2026-12-19 07:13:15
 Sticker | 500,000 € | Market | 2026-12-19 14:27:51
 Chukwuemeka | 5,186,103 € | Market | 2026-12-19 18:24:25
 Lemke | 1,520,576 € | Market | 2026-12-20 00:46:30
-Karius | 16,531,659 € | Vanilleeis23 | Kein Ablaufdatum
+Laimer | 12,900,356 € | Market | 2026-12-20 01:41:25
 Eggestein | 25,593,952 € | Vanilleeis23 | Kein Ablaufdatum
+Maina | 7,959,021 € | Vanilleeis23 | Kein Ablaufdatum
 Karazor | 5,586,301 € | Joel | Kein Ablaufdatum
 Burkardt | 29,914,449 € | Robinho | Kein Ablaufdatum
-Nkunku | 30,274,870 € | Braunbär7 | Kein Ablaufdatum
 Dinkçi | 11,601,134 € | Timo Kramer  | Kein Ablaufdatum
 Kemlein | 500,000 € | Julian | Kein Ablaufdatum
 Kömür | 2,381,964 € | Robinho | Kein Ablaufdatum
 Kristof | 10,089,482 € | Timo Kramer  | Kein Ablaufdatum
 Honorat | 9,242,758 € | Joel | Kein Ablaufdatum
 Grüll | 20,898,255 € | Timo Kramer  | Kein Ablaufdatum
-Behrens | 14,921,598 € | Vanilleeis23 | Kein Ablaufdatum
 Jaquez | 8,407,826 € | Braunbär7 | Kein Ablaufdatum
 Adeline | 6,956,278 € | Robinho | Kein Ablaufdatum
