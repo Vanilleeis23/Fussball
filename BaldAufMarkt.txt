@@ -28,4 +28,4 @@
   2026-12-03 09:21:27 | Boey
 
 
-=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Suzuki' nicht in ÜberMarktGelaufen.txt gefunden. ===
+=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Goto' nicht in ÜberMarktGelaufen.txt gefunden. ===
