@@ -1,5 +1,3 @@
-Stanišić | 19,522,722 € | Market | 2026-12-19 18:22:52
-Chukwuemeka | 5,302,483 € | Market | 2026-12-19 18:24:25
 Kramarić | 3,572,477 € | Market | 2026-12-19 19:59:38
 Karetsas | 14,023,607 € | Market | 2026-12-19 20:47:43
 Darvich | 500,000 € | Market | 2026-12-19 21:20:09
@@ -13,11 +11,14 @@ Schnitzer | 3,268,855 € | Market | 2026-12-20 04:47:57
 Koné | 1,619,603 € | Market | 2026-12-20 08:24:07
 Bachmann | 500,000 € | Market | 2026-12-20 10:30:56
 Kuruçay | 9,922,060 € | Market | 2026-12-20 12:31:47
+Boey | 7,500,210 € | Market | 2026-12-20 15:54:23
 Blaswich | 500,000 € | Market | 2026-12-20 17:13:17
 Sebulonsen | 6,377,425 € | Market | 2026-12-20 19:28:48
+Nguefack | 500,000 € | Market | 2026-12-20 19:29:10
 Tella | 7,695,383 € | Market | 2026-12-20 21:43:50
 Arthur | 8,669,417 € | Market | 2026-12-21 02:43:20
 Petersson | 500,000 € | Market | 2026-12-21 04:00:18
+Schlager | 500,000 € | Market | 2026-12-21 07:48:40
 Karazor | 5,830,717 € | Joel | Kein Ablaufdatum
 Kemlein | 500,000 € | Julian | Kein Ablaufdatum
 Honorat | 9,309,318 € | Joel | Kein Ablaufdatum

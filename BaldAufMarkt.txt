@@ -1,10 +1,9 @@
 ==================================================
  VERKAUF AN DEN MARKT (VERLAUF)
- REFERENZ: Tella (2026-12-03 03:18:15) [Transactionen.txt]
+ REFERENZ: Boey (2026-12-03 09:21:27) [Transactionen.txt]
 ==================================================
 
 --- 10 Spieler davor (historisch) ---
-  2026-12-02 10:58:24 | Chukwuemeka
   2026-12-02 10:58:27 | Suzuki
   2026-12-02 14:52:21 | Schnitzer
   2026-12-02 22:19:08 | Karetsas
@@ -14,9 +13,9 @@
   2026-12-02 23:43:00 | Kuruçay
   2026-12-02 23:43:20 | Becker
   2026-12-03 00:07:09 | Stanišić
+  2026-12-03 03:18:15 | Tella
 
 --- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
-  2026-12-03 09:21:27 | Boey
   2026-12-03 13:12:31 | Chabot
   2026-12-03 14:25:42 | Baack
   2026-12-03 16:03:30 | Banzuzi
@@ -26,6 +25,35 @@
   2026-12-04 10:21:32 | Rönnow
   2026-12-04 10:21:35 | Krauß
   2026-12-04 10:21:39 | Wolf
+  2026-12-04 11:39:11 | Sander
 
 
-=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Tella' nicht in ÜberMarktGelaufen.txt gefunden. ===
+==================================================
+ ÜBER DEN MARKT GELAUFEN (VERLAUF)
+ REFERENZ: Schlager (2026-12-19 17:46:40) [ÜberMarktGelaufen.txt]
+==================================================
+
+--- 10 Spieler davor (historisch) ---
+  2026-11-18 07:42:06 | Leopold
+  2026-11-20 10:56:22 | Kobel
+  2026-11-20 12:42:55 | Eichhorn
+  2026-11-21 03:11:39 | Urbig
+  2026-11-22 00:13:49 | Konstantelias
+  2026-11-22 13:33:53 | Codjo-Evora
+  2026-11-23 11:43:41 | Sakar
+  2026-11-25 13:51:02 | Darvich
+  2026-11-27 00:52:02 | Wisbereit
+  2026-11-27 17:16:29 | Lasme
+
+--- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
+  2026-11-28 11:23:45 | Meyer <-- SKIP (KÜRZLICH GEKAUFT)
+  2026-11-28 15:16:01 | Schmahl
+  2026-11-29 09:05:45 | Santos
+  2026-11-30 09:22:16 | Klaus
+  2026-11-30 09:22:16 | Schubert
+  2026-12-01 09:16:52 | Futkeu <-- SKIP (KÜRZLICH GEKAUFT)
+  2026-12-01 09:16:52 | Ribeiro <-- SKIP (KÜRZLICH GEKAUFT)
+  2026-12-03 08:18:17 | Heskey
+  2026-12-04 08:19:57 | Batista Meier
+  2026-12-04 08:19:57 | Waldschmidt
+
