@@ -1,10 +1,9 @@
 ==================================================
  VERKAUF AN DEN MARKT (VERLAUF)
- REFERENZ: Stanišić (2026-12-03 00:07:09) [Transactionen.txt]
+ REFERENZ: Tella (2026-12-03 03:18:15) [Transactionen.txt]
 ==================================================
 
 --- 10 Spieler davor (historisch) ---
-  2026-12-02 06:29:37 | Ljubičić
   2026-12-02 10:58:24 | Chukwuemeka
   2026-12-02 10:58:27 | Suzuki
   2026-12-02 14:52:21 | Schnitzer
@@ -14,9 +13,9 @@
   2026-12-02 22:53:29 | Deman
   2026-12-02 23:43:00 | Kuruçay
   2026-12-02 23:43:20 | Becker
+  2026-12-03 00:07:09 | Stanišić
 
 --- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
-  2026-12-03 03:18:15 | Tella
   2026-12-03 09:21:27 | Boey
   2026-12-03 13:12:31 | Chabot
   2026-12-03 14:25:42 | Baack
@@ -26,34 +25,7 @@
   2026-12-04 10:21:29 | Gyamerah
   2026-12-04 10:21:32 | Rönnow
   2026-12-04 10:21:35 | Krauß
+  2026-12-04 10:21:39 | Wolf
 
 
-==================================================
- ÜBER DEN MARKT GELAUFEN (VERLAUF)
- REFERENZ: Petersson (2026-12-19 06:58:18) [ÜberMarktGelaufen.txt]
-==================================================
-
---- 10 Spieler davor (historisch) ---
-  2026-08-23 17:35:21 | Palacios
-  2026-08-23 18:42:34 | Lippmann
-  2026-08-23 18:42:34 | Vogt
-  2026-08-23 19:33:23 | Gendrey
-  2026-08-24 00:36:51 | Nyland
-  2026-08-24 01:34:28 | Castañeda
-  2026-08-24 05:15:40 | Jeong
-  2026-08-24 07:00:17 | Marino
-  2026-08-24 07:52:27 | Grüll
-  2026-08-24 07:52:27 | Mensah
-
---- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
-  2026-08-24 13:43:01 | Amoako
-  2026-08-24 15:11:47 | Castrop
-  2026-08-24 16:04:00 | Hübers
-  2026-08-25 01:34:07 | Arévalo
-  2026-08-25 01:34:07 | Nartey <-- SKIP (KÜRZLICH GEKAUFT)
-  2026-08-25 03:51:36 | Osterhage
-  2026-08-25 05:12:10 | Arrhov
-  2026-08-25 05:12:10 | Führich
-  2026-08-25 05:12:10 | Köhn <-- SKIP (KÜRZLICH GEKAUFT)
-  2026-08-25 07:46:41 | Futkeu <-- SKIP (KÜRZLICH GEKAUFT)
-
+=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Tella' nicht in ÜberMarktGelaufen.txt gefunden. ===
