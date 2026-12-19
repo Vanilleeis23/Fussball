@@ -1,11 +1,9 @@
 ==================================================
  VERKAUF AN DEN MARKT (VERLAUF)
- REFERENZ: Kuruçay (2026-12-02 23:43:00) [Transactionen.txt]
+ REFERENZ: Stanišić (2026-12-03 00:07:09) [Transactionen.txt]
 ==================================================
 
 --- 10 Spieler davor (historisch) ---
-  2026-11-30 23:22:51 | Schäfer
-  2026-12-01 09:14:14 | Lemperle
   2026-12-02 06:29:37 | Ljubičić
   2026-12-02 10:58:24 | Chukwuemeka
   2026-12-02 10:58:27 | Suzuki
@@ -14,10 +12,10 @@
   2026-12-02 22:19:25 | Friedrich
   2026-12-02 22:44:10 | Chiarodia
   2026-12-02 22:53:29 | Deman
+  2026-12-02 23:43:00 | Kuruçay
+  2026-12-02 23:43:20 | Becker
 
 --- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
-  2026-12-02 23:43:20 | Becker <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
-  2026-12-03 00:07:09 | Stanišić
   2026-12-03 03:18:15 | Tella
   2026-12-03 09:21:27 | Boey
   2026-12-03 13:12:31 | Chabot
@@ -26,6 +24,36 @@
   2026-12-04 02:10:27 | Seol
   2026-12-04 10:09:50 | Flekken
   2026-12-04 10:21:29 | Gyamerah
+  2026-12-04 10:21:32 | Rönnow
+  2026-12-04 10:21:35 | Krauß
 
 
-=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Kuruçay' nicht in ÜberMarktGelaufen.txt gefunden. ===
+==================================================
+ ÜBER DEN MARKT GELAUFEN (VERLAUF)
+ REFERENZ: Stanišić (2026-12-19 01:29:52) [ÜberMarktGelaufen.txt]
+==================================================
+
+--- 10 Spieler davor (historisch) ---
+  2026-10-27 19:42:57 | Ayhan
+  2026-10-27 22:17:52 | Leopold
+  2026-10-29 08:03:00 | Ogundu
+  2026-10-30 01:58:02 | Schnitzer
+  2026-10-31 00:44:31 | Eichhorn
+  2026-10-31 13:25:23 | Kobel
+  2026-10-31 22:31:11 | Urbig
+  2026-11-01 02:08:02 | Džeko
+  2026-11-01 02:08:02 | Sakar
+  2026-11-01 16:05:29 | Konstantelias
+
+--- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
+  2026-11-02 16:47:12 | Badé
+  2026-11-04 02:19:37 | Wisbereit
+  2026-11-04 18:13:54 | Lasme
+  2026-11-04 18:13:54 | Schubert
+  2026-11-06 02:31:22 | Darvich
+  2026-11-06 15:08:59 | Meyer <-- SKIP (KÜRZLICH GEKAUFT)
+  2026-11-07 16:35:29 | Santos
+  2026-11-07 16:35:29 | Schlager
+  2026-11-08 08:17:36 | Klaus
+  2026-11-08 08:17:36 | Schmahl
+
