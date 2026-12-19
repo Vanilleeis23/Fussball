@@ -1,10 +1,3 @@
-Aséko | 4,204,959 € | Market | 2026-12-19 03:38:35
-Becker | 5,276,252 € | Market | 2026-12-19 04:04:44
-Suzuki | 22,614,028 € | Market | 2026-12-19 04:46:37
-Ben Seghir | 500,000 € | Market | 2026-12-19 05:34:59
-Diehl | 500,000 € | Market | 2026-12-19 06:23:16
-Castro-Montes | 500,000 € | Market | 2026-12-19 06:25:21
-Tangvik | 500,000 € | Market | 2026-12-19 07:13:15
 Ljubičić | 4,184,618 € | Market | 2026-12-19 10:54:04
 Sticker | 500,000 € | Market | 2026-12-19 14:27:51
 Chiarodia | 5,173,458 € | Market | 2026-12-19 15:05:24
@@ -16,9 +9,14 @@ Friedrich | 2,871,192 € | Market | 2026-12-19 21:57:50
 Mickelson | 500,000 € | Market | 2026-12-19 22:06:37
 Deman | 7,856,944 € | Market | 2026-12-19 23:40:58
 Lemke | 1,400,031 € | Market | 2026-12-20 00:46:30
+Nsoki | 500,000 € | Market | 2026-12-20 01:00:19
 Laimer | 12,344,774 € | Market | 2026-12-20 01:41:25
+Koné | 1,619,603 € | Market | 2026-12-20 08:24:07
 Kuruçay | 9,922,060 € | Market | 2026-12-20 12:31:47
+Blaswich | 500,000 € | Market | 2026-12-20 17:13:17
 Sebulonsen | 6,377,425 € | Market | 2026-12-20 19:28:48
+Arthur | 8,669,417 € | Market | 2026-12-21 02:43:20
+Petersson | 500,000 € | Market | 2026-12-21 04:00:18
 Karazor | 5,830,717 € | Joel | Kein Ablaufdatum
 Kemlein | 500,000 € | Julian | Kein Ablaufdatum
 Honorat | 9,309,318 € | Joel | Kein Ablaufdatum
