@@ -1,9 +1,10 @@
 ==================================================
  VERKAUF AN DEN MARKT (VERLAUF)
- REFERENZ: Baack (2026-12-03 14:25:42) [Transactionen.txt]
+ REFERENZ: Chabot (2026-12-03 13:12:31) [Transactionen.txt]
 ==================================================
 
 --- 10 Spieler davor (historisch) ---
+  2026-12-02 14:52:21 | Schnitzer
   2026-12-02 22:19:08 | Karetsas
   2026-12-02 22:19:25 | Friedrich
   2026-12-02 22:44:10 | Chiarodia
@@ -13,10 +14,10 @@
   2026-12-03 00:07:09 | Stanišić
   2026-12-03 03:18:15 | Tella
   2026-12-03 09:21:27 | Boey
-  2026-12-03 13:12:31 | Chabot
 
 --- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
-  2026-12-03 16:03:30 | Banzuzi <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
+  2026-12-03 14:25:42 | Baack <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
+  2026-12-03 16:03:30 | Banzuzi
   2026-12-04 02:10:27 | Seol
   2026-12-04 10:09:50 | Flekken
   2026-12-04 10:21:29 | Gyamerah
@@ -25,7 +26,6 @@
   2026-12-04 10:21:39 | Wolf
   2026-12-04 11:39:11 | Sander
   2026-12-04 13:00:12 | Caci
-  2026-12-04 15:06:08 | Medina
 
 
-=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Ndiaye' nicht in ÜberMarktGelaufen.txt gefunden. ===
+=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Ito' nicht in ÜberMarktGelaufen.txt gefunden. ===
