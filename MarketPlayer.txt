@@ -1,24 +1,24 @@
-Gray | 500,000 € | Market | 2026-12-21 01:53:50
-Arthur | 8,513,873 € | Market | 2026-12-21 02:43:20
-Wisbereit | 500,000 € | Market | 2026-12-21 03:10:21
-Petersson | 500,000 € | Market | 2026-12-21 04:00:18
-Ndiaye | 2,078,368 € | Market | 2026-12-21 06:27:12
-Schlager | 500,000 € | Market | 2026-12-21 07:48:40
-Al Dakhil | 581,057 € | Market | 2026-12-21 08:30:04
-Gantenbein | 621,790 € | Market | 2026-12-21 10:03:28
-Kübler | 1,307,540 € | Market | 2026-12-21 10:16:20
-Terrier | 500,000 € | Market | 2026-12-21 10:37:13
-Schnellbacher | 500,000 € | Market | 2026-12-21 10:54:28
-Günter | 500,000 € | Market | 2026-12-21 13:47:07
-Schmahl | 500,000 € | Market | 2026-12-21 16:42:53
-Davies | 21,030,628 € | Market | 2026-12-21 21:39:16
-Sambi Lokonga | 2,372,422 € | Market | 2026-12-21 22:32:59
-Santos | 500,000 € | Market | 2026-12-22 01:52:09
-Baack | 3,991,889 € | Market | 2026-12-22 01:52:32
-Ito | 5,725,322 € | Market | 2026-12-22 04:33:44
-Vagnoman | 8,548,817 € | Market | 2026-12-22 04:49:55
-Nakuzola | 500,000 € | Market | 2026-12-22 10:03:49
-Chabot | 13,763,145 € | Market | 2026-12-22 10:29:51
+Wisbereit | 500,000 € | Market | 2026-12-21 03:10:22
+Petersson | 500,000 € | Market | 2026-12-21 04:00:19
+Ndiaye | 2,078,368 € | Market | 2026-12-21 06:27:13
+Schlager | 500,000 € | Market | 2026-12-21 07:48:41
+Al Dakhil | 581,057 € | Market | 2026-12-21 08:30:05
+Gantenbein | 621,790 € | Market | 2026-12-21 10:03:29
+Kübler | 1,307,540 € | Market | 2026-12-21 10:16:21
+Terrier | 500,000 € | Market | 2026-12-21 10:37:14
+Schnellbacher | 500,000 € | Market | 2026-12-21 10:54:29
+Günter | 500,000 € | Market | 2026-12-21 13:47:08
+Schmahl | 500,000 € | Market | 2026-12-21 16:42:54
+Davies | 21,030,628 € | Market | 2026-12-21 21:39:17
+Sambi Lokonga | 2,372,422 € | Market | 2026-12-21 22:33:00
+Scally | 9,914,405 € | Market | 2026-12-21 23:43:37
+Santos | 500,000 € | Market | 2026-12-22 01:52:10
+Baack | 3,991,889 € | Market | 2026-12-22 01:52:33
+Ito | 5,725,322 € | Market | 2026-12-22 04:33:45
+Vagnoman | 8,548,817 € | Market | 2026-12-22 04:49:56
+Klaas | 500,000 € | Market | 2026-12-22 09:46:51
+Nakuzola | 500,000 € | Market | 2026-12-22 10:03:50
+Chabot | 13,763,145 € | Market | 2026-12-22 10:29:52
 Anton | 36,482,715 € | Sascha187 | Kein Ablaufdatum
 Heuer Fernandes | 12,108,020 € | Sascha187 | Kein Ablaufdatum
 Karazor | 6,169,719 € | Joel | Kein Ablaufdatum
