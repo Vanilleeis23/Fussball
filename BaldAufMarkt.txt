@@ -1,59 +1,31 @@
 ==================================================
  VERKAUF AN DEN MARKT (VERLAUF)
- REFERENZ: Upamecano (2026-12-04 17:17:37) [Transactionen.txt]
+ REFERENZ: Gyamerah (2026-12-04 10:21:29) [Transactionen.txt]
 ==================================================
 
 --- 10 Spieler davor (historisch) ---
+  2026-12-02 23:43:00 | Kuruçay
+  2026-12-02 23:43:20 | Becker
+  2026-12-03 00:07:09 | Stanišić
+  2026-12-03 03:18:15 | Tella
+  2026-12-03 09:21:27 | Boey
+  2026-12-03 13:12:31 | Chabot
+  2026-12-03 14:25:42 | Baack
   2026-12-03 16:03:30 | Banzuzi
   2026-12-04 02:10:27 | Seol
   2026-12-04 10:09:50 | Flekken
-  2026-12-04 10:21:29 | Gyamerah
-  2026-12-04 10:21:32 | Rönnow
-  2026-12-04 10:21:35 | Krauß
-  2026-12-04 10:21:39 | Wolf
-  2026-12-04 11:39:11 | Sander
-  2026-12-04 13:00:12 | Caci
-  2026-12-04 15:06:08 | Medina
 
 --- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
+  2026-12-04 10:21:32 | Rönnow <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
+  2026-12-04 10:21:35 | Krauß <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
+  2026-12-04 10:21:39 | Wolf <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
+  2026-12-04 11:39:11 | Sander <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
+  2026-12-04 13:00:12 | Caci <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
+  2026-12-04 15:06:08 | Medina
+  2026-12-04 17:17:37 | Upamecano <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
   2026-12-04 18:12:53 | Džeko
   2026-12-04 21:17:50 | Seimen
-  2026-12-04 21:19:39 | Dōan
-  2026-12-05 11:10:46 | Obermair
-  2026-12-05 19:29:39 | Nandja
-  2026-12-05 22:26:06 | Scherhant
-  2026-12-06 17:20:54 | Curda
-  2026-12-06 19:28:02 | Koch
-  2026-12-08 00:00:34 | Estève
-  2026-12-08 10:48:48 | Ilic
+  2026-12-04 21:19:39 | Dōan <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
 
 
-==================================================
- ÜBER DEN MARKT GELAUFEN (VERLAUF)
- REFERENZ: Upamecano (2026-12-22 00:35:55) [ÜberMarktGelaufen.txt]
-==================================================
-
---- 10 Spieler davor (historisch) ---
-  2026-09-22 01:16:19 | Eichhorn
-  2026-09-22 16:52:39 | Urbig
-  2026-09-23 02:31:35 | Poreba
-  2026-09-23 12:01:25 | Kobel
-  2026-09-23 13:34:07 | Demirović
-  2026-09-24 01:40:49 | Džeko
-  2026-09-24 10:38:16 | Undav
-  2026-09-24 11:59:34 | Konstantelias
-  2026-09-24 17:04:47 | Schmahl
-  2026-09-25 08:49:20 | Stanišić
-
---- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
-  2026-09-25 08:49:20 | Wisbereit <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
-  2026-09-25 15:45:45 | Sticker
-  2026-09-26 00:18:53 | Laimer
-  2026-09-26 09:39:29 | Meyer <-- SKIP (KÜRZLICH GEKAUFT)
-  2026-09-26 09:39:29 | Santos <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
-  2026-09-26 15:04:17 | Badé
-  2026-09-26 19:09:29 | Klaus <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
-  2026-09-27 10:48:58 | Siebeking
-  2026-09-28 00:09:35 | Darvich <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
-  2026-09-28 00:09:35 | Heskey
-
+=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Remberg' nicht in ÜberMarktGelaufen.txt gefunden. ===
