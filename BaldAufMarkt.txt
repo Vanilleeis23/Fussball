@@ -1,11 +1,9 @@
 ==================================================
  VERKAUF AN DEN MARKT (VERLAUF)
- REFERENZ: Seimen (2026-12-04 21:17:50) [Transactionen.txt]
+ REFERENZ: Obermair (2026-12-05 11:10:46) [Transactionen.txt]
 ==================================================
 
 --- 10 Spieler davor (historisch) ---
-  2026-12-04 10:09:50 | Flekken
-  2026-12-04 10:21:29 | Gyamerah
   2026-12-04 10:21:32 | Rönnow
   2026-12-04 10:21:35 | Krauß
   2026-12-04 10:21:39 | Wolf
@@ -14,10 +12,10 @@
   2026-12-04 15:06:08 | Medina
   2026-12-04 17:17:37 | Upamecano
   2026-12-04 18:12:53 | Džeko
+  2026-12-04 21:17:50 | Seimen
+  2026-12-04 21:19:39 | Dōan
 
 --- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
-  2026-12-04 21:19:39 | Dōan
-  2026-12-05 11:10:46 | Obermair
   2026-12-05 19:29:39 | Nandja
   2026-12-05 22:26:06 | Scherhant
   2026-12-06 17:20:54 | Curda
@@ -26,6 +24,8 @@
   2026-12-08 10:48:48 | Ilic
   2026-12-09 20:39:50 | Regeer
   2026-12-09 21:00:05 | Bernardo
+  2026-12-10 17:07:00 | Quetant
+  2026-12-10 18:45:50 | Kobel
 
 
-=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Yilmaz' nicht in ÜberMarktGelaufen.txt gefunden. ===
+=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Poulsen' nicht in ÜberMarktGelaufen.txt gefunden. ===
