@@ -16,7 +16,7 @@
   2026-12-04 18:12:53 | Džeko
 
 --- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
-  2026-12-04 21:19:39 | Dōan <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
+  2026-12-04 21:19:39 | Dōan
   2026-12-05 11:10:46 | Obermair
   2026-12-05 19:29:39 | Nandja
   2026-12-05 22:26:06 | Scherhant
@@ -28,4 +28,4 @@
   2026-12-09 21:00:05 | Bernardo
 
 
-=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Conté' nicht in ÜberMarktGelaufen.txt gefunden. ===
+=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Yilmaz' nicht in ÜberMarktGelaufen.txt gefunden. ===
