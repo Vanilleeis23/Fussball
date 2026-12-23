@@ -1,15 +1,10 @@
-Millgramm | 500,000 € | Market | 2026-12-23 12:56:39
-Lasme | 500,000 € | Market | 2026-12-23 15:25:01
-Schallenberg | 500,000 € | Market | 2026-12-23 17:05:09
-Conté | 10,868,721 € | Market | 2026-12-23 17:29:51
-Wolf | 10,900,444 € | Market | 2026-12-23 17:43:18
-Gyamerah | 1,605,523 € | Market | 2026-12-23 18:04:46
 Jeong | 525,573 € | Market | 2026-12-23 18:22:35
 Pimpong | 884,407 € | Market | 2026-12-23 19:25:58
 Sander | 3,815,019 € | Market | 2026-12-23 22:11:00
 Seimen | 10,551,457 € | Market | 2026-12-23 22:59:48
 Schubert | 500,000 € | Market | 2026-12-23 23:42:47
 Džeko | 704,641 € | Market | 2026-12-23 23:46:14
+Tillman | 7,360,678 € | Market | 2026-12-24 03:34:17
 Lerma | 500,000 € | Market | 2026-12-24 10:24:13
 Jung | 500,000 € | Market | 2026-12-24 11:50:00
 Ullrich | 510,903 € | Market | 2026-12-24 12:08:03
@@ -19,7 +14,9 @@ Schwolow | 500,000 € | Market | 2026-12-24 22:23:46
 Köbbing | 500,000 € | Market | 2026-12-25 00:07:40
 Poulsen | 622,101 € | Market | 2026-12-25 00:10:43
 Mane | 2,716,182 € | Market | 2026-12-25 00:14:01
+Bolin | 1,767,237 € | Market | 2026-12-25 00:43:13
 Obermair | 9,108,234 € | Market | 2026-12-25 00:55:40
+Moerstedt | 500,000 € | Market | 2026-12-25 06:34:18
 Anton | 34,729,722 € | Sascha187 | Kein Ablaufdatum
 Heuer Fernandes | 11,518,261 € | Sascha187 | Kein Ablaufdatum
 Karazor | 6,623,976 € | Joel | Kein Ablaufdatum

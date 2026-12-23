@@ -28,4 +28,4 @@
   2026-12-10 18:45:50 | Kobel
 
 
-=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Poulsen' nicht in ÜberMarktGelaufen.txt gefunden. ===
+=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Moerstedt' nicht in ÜberMarktGelaufen.txt gefunden. ===
