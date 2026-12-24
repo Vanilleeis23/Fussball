@@ -1,10 +1,9 @@
 ==================================================
  VERKAUF AN DEN MARKT (VERLAUF)
- REFERENZ: Curda (2026-12-06 17:20:54) [Transactionen.txt]
+ REFERENZ: Koch (2026-12-06 19:28:02) [Transactionen.txt]
 ==================================================
 
 --- 10 Spieler davor (historisch) ---
-  2026-12-04 11:39:11 | Sander
   2026-12-04 13:00:12 | Caci
   2026-12-04 15:06:08 | Medina
   2026-12-04 17:17:37 | Upamecano
@@ -14,9 +13,9 @@
   2026-12-05 11:10:46 | Obermair
   2026-12-05 19:29:39 | Nandja
   2026-12-05 22:26:06 | Scherhant
+  2026-12-06 17:20:54 | Curda
 
 --- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
-  2026-12-06 19:28:02 | Koch
   2026-12-08 00:00:34 | Estève
   2026-12-08 10:48:48 | Ilic
   2026-12-09 20:39:50 | Regeer
@@ -26,6 +25,35 @@
   2026-12-10 23:35:54 | Ulreich
   2026-12-11 07:49:39 | Atubolu
   2026-12-11 15:06:47 | Hendriks
+  2026-12-11 15:52:21 | Bülter
 
 
-=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Rosenfelder' nicht in ÜberMarktGelaufen.txt gefunden. ===
+==================================================
+ ÜBER DEN MARKT GELAUFEN (VERLAUF)
+ REFERENZ: Assignon (2026-12-24 17:27:17) [ÜberMarktGelaufen.txt]
+==================================================
+
+--- 10 Spieler davor (historisch) ---
+  2026-09-04 08:29:13 | Königsdörffer
+  2026-09-04 08:29:13 | Laimer
+  2026-09-04 08:29:13 | Nebel
+  2026-09-04 08:29:13 | Stanišić
+  2026-09-04 08:29:13 | Undav
+  2026-09-04 08:29:13 | Wisbereit
+  2026-09-04 09:39:56 | El Aynaoui
+  2026-09-04 09:39:56 | Konstantelias
+  2026-09-04 16:20:55 | Schmahl
+  2026-09-04 16:20:55 | Upamecano
+
+--- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
+  2026-09-04 20:23:40 | Møller Wolfe
+  2026-09-04 20:56:18 | Capaldo <-- SKIP (KÜRZLICH GEKAUFT)
+  2026-09-05 18:04:22 | Badé
+  2026-09-06 00:57:18 | Backhaus
+  2026-09-06 00:57:18 | Rothe
+  2026-09-06 00:57:18 | Santos <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
+  2026-09-06 07:56:39 | Sticker
+  2026-09-06 19:02:10 | Culbreath
+  2026-09-06 19:02:10 | Siebeking
+  2026-09-07 06:39:02 | Meyer <-- SKIP (KÜRZLICH GEKAUFT)
+
