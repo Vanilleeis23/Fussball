@@ -1,4 +1,3 @@
-Tillman | 7,417,352 € | Market | 2026-12-24 03:34:17
 Lerma | 500,000 € | Market | 2026-12-24 10:24:13
 Jung | 500,000 € | Market | 2026-12-24 11:50:00
 Ullrich | 647,212 € | Market | 2026-12-24 12:08:03
@@ -11,12 +10,15 @@ Schwolow | 517,984 € | Market | 2026-12-24 22:23:46
 Köbbing | 500,000 € | Market | 2026-12-25 00:07:40
 Poulsen | 889,677 € | Market | 2026-12-25 00:10:43
 Mane | 2,821,072 € | Market | 2026-12-25 00:14:01
+Schmied | 2,672,590 € | Market | 2026-12-25 00:38:40
 Bolin | 1,823,182 € | Market | 2026-12-25 00:43:13
 Obermair | 9,283,271 € | Market | 2026-12-25 00:55:40
 Ilicevic | 528,498 € | Market | 2026-12-25 01:28:11
+Lidberg | 505,403 € | Market | 2026-12-25 04:33:03
 Nwaneri | 3,451,580 € | Market | 2026-12-25 05:25:31
 Moerstedt | 504,198 € | Market | 2026-12-25 06:34:18
 Hack | 1,780,544 € | Market | 2026-12-25 10:08:54
+Grahl | 500,000 € | Market | 2026-12-25 21:44:18
 Anton | 34,149,480 € | Sascha187 | Kein Ablaufdatum
 Heuer Fernandes | 11,427,225 € | Sascha187 | Kein Ablaufdatum
 Karazor | 6,896,354 € | Joel | Kein Ablaufdatum
