@@ -28,4 +28,32 @@
   2026-12-11 17:17:07 | Gnabry
 
 
-=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Estève' nicht in ÜberMarktGelaufen.txt gefunden. ===
+==================================================
+ ÜBER DEN MARKT GELAUFEN (VERLAUF)
+ REFERENZ: Kohr (2026-12-25 16:38:49) [ÜberMarktGelaufen.txt]
+==================================================
+
+--- 10 Spieler davor (historisch) ---
+  2026-12-01 09:16:52 | Ribeiro
+  2026-12-03 08:18:17 | Heskey
+  2026-12-04 08:19:57 | Batista Meier
+  2026-12-04 08:19:57 | Waldschmidt
+  2026-12-04 16:09:08 | Nyland
+  2026-12-05 10:00:43 | Pimpong
+  2026-12-07 00:19:36 | Siebeking
+  2026-12-07 09:03:50 | Yamamoto
+  2026-12-07 22:50:51 | Eichhorn
+  2026-12-07 22:50:51 | Lehmann
+
+--- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
+  2026-12-09 05:25:39 | Kolke
+  2026-12-09 21:53:28 | Labrović
+  2026-12-10 10:32:42 | Stalmach
+  2026-12-11 21:49:14 | Kawasaki
+  2026-12-11 21:49:14 | Konstantelias
+  2026-12-12 12:01:43 | Danfa
+  2026-12-13 03:50:37 | Riedl
+  2026-12-14 07:48:24 | Leopold <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
+  2026-12-16 22:42:22 | Sakar <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
+  2026-12-19 23:05:38 | Darvich <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
+

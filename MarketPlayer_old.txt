@@ -1,19 +1,19 @@
-Lidberg | 610,185 € | Market | 2026-12-25 04:33:03
-Nwaneri | 3,367,381 € | Market | 2026-12-25 05:25:31
-Koch | 16,501,009 € | Market | 2026-12-25 05:50:57
-Kofane | 6,534,025 € | Market | 2026-12-25 05:59:33
-Moerstedt | 617,562 € | Market | 2026-12-25 06:34:18
-Stöger | 500,000 € | Market | 2026-12-25 10:06:09
-Hack | 2,036,841 € | Market | 2026-12-25 10:08:54
 Ljubičić | 500,000 € | Market | 2026-12-25 14:22:56
 Grahl | 500,000 € | Market | 2026-12-25 21:44:18
 Albert | 974,732 € | Market | 2026-12-26 01:56:22
 Heskey | 500,000 € | Market | 2026-12-26 02:17:06
+Eichhorn | 1,675,071 € | Market | 2026-12-26 04:16:54
 Rosenfelder | 1,211,617 € | Market | 2026-12-26 05:04:04
+Pruhs | 500,000 € | Market | 2026-12-26 05:30:43
 Vozar | 622,964 € | Market | 2026-12-26 05:34:54
 Wöber | 630,832 € | Market | 2026-12-26 06:25:23
+Estève | 4,058,115 € | Market | 2026-12-26 06:54:29
+Waldschmidt | 500,000 € | Market | 2026-12-26 07:19:55
 Assignon | 2,858,782 € | Market | 2026-12-26 07:45:17
+Moore | 11,490,199 € | Market | 2026-12-26 10:59:36
 Scherhant | 17,348,465 € | Market | 2026-12-26 17:10:10
+Raab | 500,000 € | Market | 2026-12-26 19:03:38
+Nicolas | 2,559,986 € | Market | 2026-12-26 19:22:50
 Anton | 33,632,106 € | Sascha187 | Kein Ablaufdatum
 Heuer Fernandes | 11,439,501 € | Sascha187 | Kein Ablaufdatum
 Karazor | 7,175,749 € | Joel | Kein Ablaufdatum
