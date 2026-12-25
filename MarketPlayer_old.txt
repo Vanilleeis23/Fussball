@@ -1,7 +1,7 @@
-Ljubičić | 500,000 € | Market | 2026-12-25 14:22:56
 Grahl | 500,000 € | Market | 2026-12-25 21:44:18
 Albert | 974,732 € | Market | 2026-12-26 01:56:22
 Heskey | 500,000 € | Market | 2026-12-26 02:17:06
+van den Berg | 500,000 € | Market | 2026-12-26 03:13:19
 Eichhorn | 1,675,071 € | Market | 2026-12-26 04:16:54
 Rosenfelder | 1,211,617 € | Market | 2026-12-26 05:04:04
 Pruhs | 500,000 € | Market | 2026-12-26 05:30:43
@@ -11,9 +11,14 @@ Estève | 4,058,115 € | Market | 2026-12-26 06:54:29
 Waldschmidt | 500,000 € | Market | 2026-12-26 07:19:55
 Assignon | 2,858,782 € | Market | 2026-12-26 07:45:17
 Moore | 11,490,199 € | Market | 2026-12-26 10:59:36
+Njinmah | 3,976,114 € | Market | 2026-12-26 11:03:11
+Widmer | 1,309,421 € | Market | 2026-12-26 12:58:00
 Scherhant | 17,348,465 € | Market | 2026-12-26 17:10:10
 Raab | 500,000 € | Market | 2026-12-26 19:03:38
 Nicolas | 2,559,986 € | Market | 2026-12-26 19:22:50
+Ruoppi | 500,000 € | Market | 2026-12-27 07:06:05
+Drewes | 500,000 € | Market | 2026-12-27 08:22:01
+Kohr | 1,189,710 € | Market | 2026-12-27 14:40:49
 Anton | 33,632,106 € | Sascha187 | Kein Ablaufdatum
 Heuer Fernandes | 11,439,501 € | Sascha187 | Kein Ablaufdatum
 Karazor | 7,175,749 € | Joel | Kein Ablaufdatum
