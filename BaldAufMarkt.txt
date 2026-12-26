@@ -1,10 +1,9 @@
 ==================================================
  VERKAUF AN DEN MARKT (VERLAUF)
- REFERENZ: Estève (2026-12-08 00:00:34) [Transactionen.txt]
+ REFERENZ: Ilic (2026-12-08 10:48:48) [Transactionen.txt]
 ==================================================
 
 --- 10 Spieler davor (historisch) ---
-  2026-12-04 15:06:08 | Medina
   2026-12-04 17:17:37 | Upamecano
   2026-12-04 18:12:53 | Džeko
   2026-12-04 21:17:50 | Seimen
@@ -14,9 +13,9 @@
   2026-12-05 22:26:06 | Scherhant
   2026-12-06 17:20:54 | Curda
   2026-12-06 19:28:02 | Koch
+  2026-12-08 00:00:34 | Estève
 
 --- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
-  2026-12-08 10:48:48 | Ilic
   2026-12-09 20:39:50 | Regeer
   2026-12-09 21:00:05 | Bernardo
   2026-12-10 17:07:00 | Quetant
@@ -26,6 +25,7 @@
   2026-12-11 15:06:47 | Hendriks
   2026-12-11 15:52:21 | Bülter
   2026-12-11 17:17:07 | Gnabry
+  2026-12-11 17:18:07 | Omari
 
 
-=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Soylu' nicht in ÜberMarktGelaufen.txt gefunden. ===
+=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Ilic' nicht in ÜberMarktGelaufen.txt gefunden. ===
