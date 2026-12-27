@@ -28,4 +28,4 @@
   2026-12-12 17:07:42 | Köhn
 
 
-=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Stage' nicht in ÜberMarktGelaufen.txt gefunden. ===
+=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Gomis' nicht in ÜberMarktGelaufen.txt gefunden. ===
