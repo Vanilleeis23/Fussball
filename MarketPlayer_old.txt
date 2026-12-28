@@ -1,35 +1,37 @@
-Müller | 1,429,871 € | Market | 2026-12-28 01:33:20
+Müller | 1,337,760 € | Market | 2026-12-28 01:33:20
 Ndiaye | 500,000 € | Market | 2026-12-28 02:00:03
 Fleck | 500,000 € | Market | 2026-12-28 02:27:15
-Ache | 4,364,299 € | Market | 2026-12-28 03:53:32
-Silas | 1,072,555 € | Market | 2026-12-28 07:56:09
-Ilic | 4,305,489 € | Market | 2026-12-28 07:57:55
-Culbreath | 622,137 € | Market | 2026-12-28 08:49:42
-ter Horst | 8,083,949 € | Market | 2026-12-28 09:17:53
-El Mala | 1,433,922 € | Market | 2026-12-28 09:22:46
+Ache | 4,246,614 € | Market | 2026-12-28 03:53:32
+Silas | 1,325,016 € | Market | 2026-12-28 07:56:09
+Ilic | 4,473,730 € | Market | 2026-12-28 07:57:55
+Culbreath | 836,716 € | Market | 2026-12-28 08:49:42
+ter Horst | 8,224,985 € | Market | 2026-12-28 09:17:53
+El Mala | 1,342,313 € | Market | 2026-12-28 09:22:46
 Arrhov | 500,000 € | Market | 2026-12-28 09:44:49
-Da Costa | 8,596,249 € | Market | 2026-12-28 10:29:46
-Imeri | 604,818 € | Market | 2026-12-28 11:54:57
-Lee | 4,503,906 € | Market | 2026-12-28 13:24:35
-Zagadou | 5,370,475 € | Market | 2026-12-28 15:01:10
+Da Costa | 8,768,777 € | Market | 2026-12-28 10:29:46
+Imeri | 508,180 € | Market | 2026-12-28 11:54:57
+Lee | 4,694,087 € | Market | 2026-12-28 13:24:35
+Zagadou | 5,563,494 € | Market | 2026-12-28 15:01:10
 Otávio | 500,000 € | Market | 2026-12-28 15:33:30
 Güther | 500,000 € | Market | 2026-12-28 19:05:43
-Banks | 4,328,084 € | Market | 2026-12-28 19:31:36
+Banks | 4,613,275 € | Market | 2026-12-28 19:31:36
+Gomis | 12,408,910 € | Market | 2026-12-28 20:03:53
 Gayret | 500,000 € | Market | 2026-12-29 00:10:19
-Bernardo | 2,485,858 € | Market | 2026-12-29 02:01:23
-Stage | 3,156,894 € | Market | 2026-12-29 02:09:35
-Anton | 32,499,032 € | Sascha187 | Kein Ablaufdatum
-Heuer Fernandes | 11,528,147 € | Sascha187 | Kein Ablaufdatum
-Karazor | 7,674,159 € | Joel | Kein Ablaufdatum
-Demirović | 15,669,867 € | Sascha187 | Kein Ablaufdatum
-Knauff | 11,962,214 € | Sascha187 | Kein Ablaufdatum
-Hložek | 10,511,376 € | Sascha187 | Kein Ablaufdatum
-Kemlein | 1,522,004 € | Julian | Kein Ablaufdatum
-Honorat | 7,986,373 € | Joel | Kein Ablaufdatum
-Undav | 25,012,871 € | Sascha187 | Kein Ablaufdatum
-Olise | 66,869,836 € | Sascha187 | Kein Ablaufdatum
-Claude-Maurice | 10,975,651 € | Sascha187 | Kein Ablaufdatum
-Maksimović | 2,353,699 € | Sascha187 | Kein Ablaufdatum
-Gruber | 12,661,640 € | Sascha187 | Kein Ablaufdatum
-Diks | 9,711,331 € | Sascha187 | Kein Ablaufdatum
-Okon-Engstler | 5,690,291 € | Sascha187 | Kein Ablaufdatum
+Bernardo | 2,374,496 € | Market | 2026-12-29 02:01:23
+Stage | 3,491,368 € | Market | 2026-12-29 02:09:35
+Gendrey | 500,000 € | Market | 2026-12-29 18:12:55
+Anton | 31,883,791 € | Sascha187 | Kein Ablaufdatum
+Heuer Fernandes | 11,585,084 € | Sascha187 | Kein Ablaufdatum
+Karazor | 7,904,173 € | Joel | Kein Ablaufdatum
+Demirović | 15,679,811 € | Sascha187 | Kein Ablaufdatum
+Knauff | 12,130,113 € | Sascha187 | Kein Ablaufdatum
+Hložek | 10,742,596 € | Sascha187 | Kein Ablaufdatum
+Kemlein | 1,809,107 € | Julian | Kein Ablaufdatum
+Honorat | 7,737,767 € | Joel | Kein Ablaufdatum
+Undav | 24,637,446 € | Sascha187 | Kein Ablaufdatum
+Olise | 66,906,478 € | Sascha187 | Kein Ablaufdatum
+Claude-Maurice | 11,170,795 € | Sascha187 | Kein Ablaufdatum
+Maksimović | 2,282,968 € | Sascha187 | Kein Ablaufdatum
+Gruber | 12,770,634 € | Sascha187 | Kein Ablaufdatum
+Diks | 9,731,802 € | Sascha187 | Kein Ablaufdatum
+Okon-Engstler | 5,945,661 € | Sascha187 | Kein Ablaufdatum

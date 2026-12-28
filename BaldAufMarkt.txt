@@ -1,9 +1,10 @@
 ==================================================
  VERKAUF AN DEN MARKT (VERLAUF)
- REFERENZ: Bernardo (2026-12-09 21:00:05) [Transactionen.txt]
+ REFERENZ: Regeer (2026-12-09 20:39:50) [Transactionen.txt]
 ==================================================
 
 --- 10 Spieler davor (historisch) ---
+  2026-12-04 18:12:53 | Džeko
   2026-12-04 21:17:50 | Seimen
   2026-12-04 21:19:39 | Dōan
   2026-12-05 11:10:46 | Obermair
@@ -13,9 +14,9 @@
   2026-12-06 19:28:02 | Koch
   2026-12-08 00:00:34 | Estève
   2026-12-08 10:48:48 | Ilic
-  2026-12-09 20:39:50 | Regeer
 
 --- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
+  2026-12-09 21:00:05 | Bernardo <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
   2026-12-10 17:07:00 | Quetant
   2026-12-10 18:45:50 | Kobel
   2026-12-10 23:35:54 | Ulreich
@@ -25,7 +26,6 @@
   2026-12-11 17:17:07 | Gnabry
   2026-12-11 17:18:07 | Omari
   2026-12-11 19:40:29 | Svensson
-  2026-12-12 17:07:42 | Köhn
 
 
-=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Gomis' nicht in ÜberMarktGelaufen.txt gefunden. ===
+=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Oermann' nicht in ÜberMarktGelaufen.txt gefunden. ===
