@@ -71,7 +71,7 @@ def run_calculate_kontostand():
                         break
 
     # 3. Bonus-Berechnung (Startdatum: 15. Aug 2026)
-    start_date = datetime(2026, 8, 15)
+    start_date = datetime(2026, 12, 29)
     today = datetime.now().replace(hour=0, minute=0, second=0, microsecond=0)
 
     # Vergangene Tage ab dem Starttag inklusive heute (+1)
