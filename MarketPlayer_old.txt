@@ -1,25 +1,24 @@
-Silas | 1,325,016 € | Market | 2026-12-28 07:56:09
-Ilic | 4,473,730 € | Market | 2026-12-28 07:57:55
-Culbreath | 836,716 € | Market | 2026-12-28 08:49:42
-ter Horst | 8,224,985 € | Market | 2026-12-28 09:17:53
-El Mala | 1,342,313 € | Market | 2026-12-28 09:22:46
-Arrhov | 500,000 € | Market | 2026-12-28 09:44:49
-Da Costa | 8,768,777 € | Market | 2026-12-28 10:29:46
-Imeri | 508,180 € | Market | 2026-12-28 11:54:57
-Lee | 4,694,087 € | Market | 2026-12-28 13:24:35
-Zagadou | 5,563,494 € | Market | 2026-12-28 15:01:10
-Otávio | 500,000 € | Market | 2026-12-28 15:33:30
-Höler | 2,178,878 € | Market | 2026-12-28 17:55:36
 Güther | 500,000 € | Market | 2026-12-28 19:05:43
 Banks | 4,613,275 € | Market | 2026-12-28 19:31:36
 Gomis | 12,408,910 € | Market | 2026-12-28 20:03:53
 Gayret | 500,000 € | Market | 2026-12-29 00:10:19
 Bernardo | 2,374,496 € | Market | 2026-12-29 02:01:23
 Stage | 3,491,368 € | Market | 2026-12-29 02:09:35
+Götze | 2,105,068 € | Market | 2026-12-29 03:56:01
+Stark | 500,000 € | Market | 2026-12-29 04:13:20
 Oermann | 500,000 € | Market | 2026-12-29 04:14:53
 Tiago Tomás | 4,543,735 € | Market | 2026-12-29 04:54:20
 Regeer | 10,467,730 € | Market | 2026-12-29 05:11:27
+Nadir | 1,012,215 € | Market | 2026-12-29 11:40:36
+Pieringer | 1,697,344 € | Market | 2026-12-29 12:37:11
+Agu | 1,745,882 € | Market | 2026-12-29 14:11:51
+Kolke | 500,000 € | Market | 2026-12-29 16:08:02
+Ogbus | 500,000 € | Market | 2026-12-29 16:29:44
 Gendrey | 500,000 € | Market | 2026-12-29 18:12:55
+Binder | 2,744,238 € | Market | 2026-12-29 19:05:28
+Kobel | 16,023,800 € | Market | 2026-12-29 20:22:59
+Rots | 8,612,349 € | Market | 2026-12-30 03:28:06
+Lynen | 3,166,124 € | Market | 2026-12-30 04:47:13
 Anton | 31,883,791 € | Sascha187 | Kein Ablaufdatum
 Heuer Fernandes | 11,585,084 € | Sascha187 | Kein Ablaufdatum
 Karazor | 7,904,173 € | Joel | Kein Ablaufdatum
