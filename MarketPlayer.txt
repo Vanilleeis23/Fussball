@@ -1,8 +1,3 @@
-Götze | 2,041,725 € | Market | 2026-12-29 03:56:01
-Stark | 500,000 € | Market | 2026-12-29 04:13:20
-Oermann | 500,000 € | Market | 2026-12-29 04:14:53
-Tiago Tomás | 4,798,345 € | Market | 2026-12-29 04:54:20
-Regeer | 10,603,934 € | Market | 2026-12-29 05:11:27
 Ulrich | 1,500,167 € | Market | 2026-12-29 11:39:13
 Nadir | 1,244,546 € | Market | 2026-12-29 11:40:36
 Pieringer | 1,920,456 € | Market | 2026-12-29 12:37:11
@@ -11,14 +6,20 @@ Kolke | 500,000 € | Market | 2026-12-29 16:08:02
 Ogbus | 500,000 € | Market | 2026-12-29 16:29:44
 Gendrey | 500,000 € | Market | 2026-12-29 18:12:55
 Lehmann | 500,000 € | Market | 2026-12-29 18:47:27
+Gnabry | 13,869,995 € | Market | 2026-12-29 19:00:24
 Binder | 2,624,816 € | Market | 2026-12-29 19:05:28
 Kobel | 16,171,058 € | Market | 2026-12-29 20:22:59
+Chandler | 500,000 € | Market | 2026-12-29 21:20:22
 Ulreich | 1,875,190 € | Market | 2026-12-29 23:25:25
 Rots | 8,865,585 € | Market | 2026-12-30 03:28:06
 Stergiou | 500,000 € | Market | 2026-12-30 03:40:20
 Lynen | 3,417,725 € | Market | 2026-12-30 04:47:13
+Kane | 44,783,023 € | Market | 2026-12-30 12:19:56
+Hendriks | 6,731,515 € | Market | 2026-12-30 15:28:21
 Trimmel | 1,633,629 € | Market | 2026-12-30 16:00:06
 Le Joncour | 500,000 € | Market | 2026-12-30 18:48:04
+Bülter | 5,264,562 € | Market | 2026-12-30 21:23:12
+Atubolu | 16,233,790 € | Market | 2026-12-31 04:16:23
 Anton | 31,297,783 € | Sascha187 | Kein Ablaufdatum
 Heuer Fernandes | 11,638,740 € | Sascha187 | Kein Ablaufdatum
 Karazor | 8,138,669 € | Joel | Kein Ablaufdatum

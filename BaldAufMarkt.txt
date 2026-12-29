@@ -1,10 +1,9 @@
 ==================================================
  VERKAUF AN DEN MARKT (VERLAUF)
- REFERENZ: Ulreich (2026-12-10 23:35:54) [Transactionen.txt]
+ REFERENZ: Atubolu (2026-12-11 07:49:39) [Transactionen.txt]
 ==================================================
 
 --- 10 Spieler davor (historisch) ---
-  2026-12-05 19:29:39 | Nandja
   2026-12-05 22:26:06 | Scherhant
   2026-12-06 17:20:54 | Curda
   2026-12-06 19:28:02 | Koch
@@ -14,46 +13,19 @@
   2026-12-09 21:00:05 | Bernardo
   2026-12-10 17:07:00 | Quetant
   2026-12-10 18:45:50 | Kobel
+  2026-12-10 23:35:54 | Ulreich
 
 --- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
-  2026-12-11 07:49:39 | Atubolu
-  2026-12-11 15:06:47 | Hendriks
-  2026-12-11 15:52:21 | Bülter
-  2026-12-11 17:17:07 | Gnabry
+  2026-12-11 15:06:47 | Hendriks <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
+  2026-12-11 15:52:21 | Bülter <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
+  2026-12-11 17:17:07 | Gnabry <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
   2026-12-11 17:18:07 | Omari
   2026-12-11 19:40:29 | Svensson
   2026-12-12 17:07:42 | Köhn
   2026-12-12 22:06:37 | Nmecha
   2026-12-13 12:34:00 | Ibrahimović
   2026-12-13 23:06:08 | Chuki
+  2026-12-14 16:09:18 | Henrichs
 
 
-==================================================
- ÜBER DEN MARKT GELAUFEN (VERLAUF)
- REFERENZ: Lehmann (2026-12-29 01:22:27) [ÜberMarktGelaufen.txt]
-==================================================
-
---- 10 Spieler davor (historisch) ---
-  2026-12-01 09:16:52 | Futkeu
-  2026-12-01 09:16:52 | Ribeiro
-  2026-12-03 08:18:17 | Heskey
-  2026-12-04 08:19:57 | Batista Meier
-  2026-12-04 08:19:57 | Waldschmidt
-  2026-12-04 16:09:08 | Nyland
-  2026-12-05 10:00:43 | Pimpong
-  2026-12-07 00:19:36 | Siebeking
-  2026-12-07 09:03:50 | Yamamoto
-  2026-12-07 22:50:51 | Eichhorn
-
---- 10 Spieler danach (NÄCHSTE KANDIDATEN - gefiltert auf letzte 12 Tage) ---
-  2026-12-08 07:48:30 | Kohr <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
-  2026-12-09 05:25:39 | Kolke <-- SKIP (BEREITS AUF DEM MARKT / KÜRZLICH GELAUFEN)
-  2026-12-09 21:53:28 | Labrović
-  2026-12-10 10:32:42 | Stalmach
-  2026-12-11 21:49:14 | Kawasaki
-  2026-12-11 21:49:14 | Konstantelias
-  2026-12-12 12:01:43 | Danfa
-  2026-12-13 03:50:37 | Riedl
-  2026-12-14 07:48:24 | Leopold
-  2026-12-16 22:42:22 | Sakar
-
+=== ÜBER DEN MARKT GELAUFEN (VERLAUF): 'Chandler' nicht in ÜberMarktGelaufen.txt gefunden. ===
