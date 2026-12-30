@@ -1,4 +1,3 @@
-Ndiaye | 500,000 € | Market | 2026-12-30 17:09:51
 Huth | 500,000 € | Market | 2026-12-30 19:36:57
 Rots | 9,130,220 € | Market | 2026-12-30 21:06:06
 Neuhaus | 10,310,896 € | Market | 2026-12-30 22:55:44
@@ -20,23 +19,26 @@ Becker | 11,834,583 € | Market | 2026-12-31 17:37:09
 Juranović | 1,297,318 € | Market | 2026-12-31 19:42:43
 Chandler | 500,000 € | Market | 2026-12-31 20:42:09
 Boniface | 1,843,241 € | Market | 2027-01-01 01:57:43
-Prömel | 12,054,760 € | Sascha187 | Kein Ablaufdatum
+Seimen | 11,331,349 € | Market | 2027-01-01 04:23:45
+Müller | 500,000 € | Braunbär7 | Kein Ablaufdatum
 Wolf | 11,679,203 € | CoachLeisi | Kein Ablaufdatum
+Burke | 2,389,352 € | Braunbär7 | Kein Ablaufdatum
 Upamecano | 35,963,744 € | Timo Kramer  | Kein Ablaufdatum
+Obermair | 10,346,446 € | Braunbär7 | Kein Ablaufdatum
 Burkardt | 30,396,558 € | Philipp | Kein Ablaufdatum
-Stanišić | 21,144,976 € | Vanilleeis23 | Kein Ablaufdatum
-Davies | 22,896,142 € | CoachLeisi | Kein Ablaufdatum
 Ryerson | 9,694,112 € | Robinho | Kein Ablaufdatum
 Tapsoba | 27,478,097 € | Braunbär7 | Kein Ablaufdatum
 Musiala | 10,802,749 € | Robinho | Kein Ablaufdatum
 Demirović | 15,768,647 € | Joel | Kein Ablaufdatum
+Scally | 9,105,591 € | Vanilleeis23 | Kein Ablaufdatum
 Noll | 18,948,182 € | Joel | Kein Ablaufdatum
 Atubolu | 16,283,929 € | Philipp | Kein Ablaufdatum
-Kade | 18,698,511 € | Philipp | Kein Ablaufdatum
 Conté | 11,332,792 € | Braunbär7 | Kein Ablaufdatum
-Muheim | 6,686,329 € | Sascha187 | Kein Ablaufdatum
 Matanović | 30,580,041 € | Sascha187 | Kein Ablaufdatum
+Vázquez | 2,439,485 € | Julian | Kein Ablaufdatum
+Herold | 500,000 € | Braunbär7 | Kein Ablaufdatum
 Kuruçay | 10,889,195 € | Robinho | Kein Ablaufdatum
+Honorat | 7,238,862 € | Braunbär7 | Kein Ablaufdatum
 Minjae | 16,678,567 € | Julian | Kein Ablaufdatum
 Poreba | 10,770,441 € | Braunbär7 | Kein Ablaufdatum
 Scheller | 12,797,903 € | CoachLeisi | Kein Ablaufdatum
@@ -46,5 +48,10 @@ Sauer | 1,221,983 € | Vanilleeis23 | Kein Ablaufdatum
 Gomis | 11,955,310 € | Braunbär7 | Kein Ablaufdatum
 Svensson | 17,784,772 € | Sascha187 | Kein Ablaufdatum
 Gruber | 12,976,526 € | Joel | Kein Ablaufdatum
+Sebulonsen | 8,218,575 € | Braunbär7 | Kein Ablaufdatum
+Tangvik | 2,732,347 € | Julian | Kein Ablaufdatum
 Lemke | 514,884 € | Vanilleeis23 | Kein Ablaufdatum
+Mensah | 1,845,198 € | Braunbär7 | Kein Ablaufdatum
+Møller Wolfe | 5,692,432 € | Braunbär7 | Kein Ablaufdatum
 Onyedika | 9,398,729 € | Robinho | Kein Ablaufdatum
+Imeri | 500,000 € | Braunbär7 | Kein Ablaufdatum
