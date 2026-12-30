@@ -1,5 +1,3 @@
-Neuhaus | 9,769,752 € | Market | 2026-12-30 22:55:44
-Osterhage | 500,000 € | Market | 2026-12-30 23:01:09
 Arrhov | 500,000 € | Market | 2026-12-31 00:01:09
 Götze | 4,939,198 € | Market | 2026-12-31 03:33:53
 Bensebaini | 7,492,696 € | Market | 2026-12-31 03:46:09
@@ -16,10 +14,12 @@ Seiwald | 1,798,020 € | Market | 2026-12-31 16:44:09
 Becker | 11,853,127 € | Market | 2026-12-31 17:37:09
 Juranović | 1,461,768 € | Market | 2026-12-31 19:42:43
 Chandler | 500,000 € | Market | 2026-12-31 20:42:09
+Makengo | 21,705,407 € | Market | 2027-01-01 00:00:10
 Schubert | 500,000 € | Market | 2027-01-01 01:30:43
 Boniface | 2,086,407 € | Market | 2027-01-01 01:57:43
 Seimen | 11,436,962 € | Market | 2027-01-01 04:23:45
 Boss | 500,000 € | Market | 2027-01-01 19:11:47
+Rots | 9,391,540 € | Market | 2027-01-01 23:18:09
 Müller | 500,000 € | Braunbär7 | Kein Ablaufdatum
 Wolf | 11,761,950 € | CoachLeisi | Kein Ablaufdatum
 Burke | 2,528,904 € | Braunbär7 | Kein Ablaufdatum
@@ -31,7 +31,6 @@ Tapsoba | 27,534,011 € | Braunbär7 | Kein Ablaufdatum
 Musiala | 10,863,015 € | Robinho | Kein Ablaufdatum
 Demirović | 15,815,704 € | Joel | Kein Ablaufdatum
 Noll | 19,040,919 € | Joel | Kein Ablaufdatum
-Atubolu | 16,333,661 € | Philipp | Kein Ablaufdatum
 Conté | 11,367,958 € | Braunbär7 | Kein Ablaufdatum
 Matanović | 30,664,656 € | Sascha187 | Kein Ablaufdatum
 Vázquez | 2,685,139 € | Julian | Kein Ablaufdatum
