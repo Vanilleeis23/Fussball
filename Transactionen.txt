@@ -10,6 +10,7 @@
 [{"slr": "CoachLeisi"}, {"pn": "Zingerle"}, {"trp": 500000}, {"dt": "2026-12-31T00:14:10Z"}]
 [{"slr": "CoachLeisi"}, {"pn": "Wisbereit"}, {"trp": 500000}, {"dt": "2026-12-31T00:13:25Z"}]
 [{"slr": "Vanilleeis23"}, {"pn": "Scally"}, {"trp": 9105591}, {"dt": "2026-12-30T22:50:51Z"}]
+[{"slr": "Robinho"}, {"pn": "Rots"}, {"trp": 10120000}, {"dt": "2026-12-30T22:06:36Z"}]
 [{"byr": "Robinho"}, {"pn": "Rots"}, {"trp": 10120000}, {"dt": "2026-12-30T22:06:36Z"}]
 [{"slr": "Joel"}, {"pn": "Guirassy"}, {"trp": 36360357}, {"dt": "2026-12-30T21:20:23Z"}]
 [{"byr": "Vanilleeis23"}, {"pn": "Spalt"}, {"trp": 2100000}, {"dt": "2026-12-30T20:12:33Z"}]
