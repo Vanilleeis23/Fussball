@@ -1,4 +1,3 @@
-Adam | 1,800,708 € | Market | 2026-12-31 13:28:33
 Backhaus | 12,546,491 € | Market | 2026-12-31 15:26:09
 Poulsen | 2,970,692 € | Market | 2026-12-31 16:11:19
 Seiwald | 1,798,020 € | Market | 2026-12-31 16:44:09
@@ -20,30 +19,17 @@ Moffi | 1,023,116 € | Market | 2027-01-01 19:31:44
 Rots | 9,391,540 € | Market | 2027-01-01 23:18:09
 Köhn | 3,252,047 € | Market | 2027-01-02 00:59:35
 Uno | 5,829,080 € | Market | 2027-01-02 01:23:53
-Wolf | 11,761,950 € | CoachLeisi | Kein Ablaufdatum
+Blaswich | 500,000 € | Market | 2027-01-02 07:25:12
 Burke | 2,528,904 € | Braunbär7 | Kein Ablaufdatum
 Obermair | 10,402,037 € | Braunbär7 | Kein Ablaufdatum
-Ryerson | 9,441,866 € | Robinho | Kein Ablaufdatum
-Musiala | 10,863,015 € | Robinho | Kein Ablaufdatum
-Demirović | 15,815,704 € | Joel | Kein Ablaufdatum
-Noll | 19,040,919 € | Joel | Kein Ablaufdatum
-Conté | 11,367,958 € | Braunbär7 | Kein Ablaufdatum
-Matanović | 30,664,656 € | Sascha187 | Kein Ablaufdatum
 Vázquez | 2,685,139 € | Julian | Kein Ablaufdatum
-Herold | 500,000 € | Braunbär7 | Kein Ablaufdatum
 Honorat | 6,989,503 € | Braunbär7 | Kein Ablaufdatum
-Minjae | 16,776,620 € | Julian | Kein Ablaufdatum
 Poreba | 10,817,622 € | Braunbär7 | Kein Ablaufdatum
-Scheller | 12,842,986 € | CoachLeisi | Kein Ablaufdatum
-Baum | 6,622,239 € | Timo Kramer  | Kein Ablaufdatum
 Sauer | 1,458,797 € | Vanilleeis23 | Kein Ablaufdatum
-Gomis | 11,742,361 € | Braunbär7 | Kein Ablaufdatum
-Svensson | 17,906,417 € | Sascha187 | Kein Ablaufdatum
-Gruber | 13,067,102 € | Joel | Kein Ablaufdatum
 Sebulonsen | 8,354,972 € | Braunbär7 | Kein Ablaufdatum
+Adam | 1,800,708 € | Braunbär7 | Kein Ablaufdatum
 Tangvik | 2,966,562 € | Julian | Kein Ablaufdatum
 Lemke | 625,939 € | Vanilleeis23 | Kein Ablaufdatum
 Mensah | 2,111,153 € | Braunbär7 | Kein Ablaufdatum
 Møller Wolfe | 5,748,046 € | Braunbär7 | Kein Ablaufdatum
-Onyedika | 9,258,248 € | Robinho | Kein Ablaufdatum
 Imeri | 500,000 € | Braunbär7 | Kein Ablaufdatum
