@@ -23,7 +23,9 @@ Mane | 5,168,722 € | Market | 2027-01-03 14:16:57
 Kohr | 3,541,615 € | Robinho | Kein Ablaufdatum
 Michel | 500,000 € | CoachLeisi | Kein Ablaufdatum
 Jatta | 500,000 € | CoachLeisi | Kein Ablaufdatum
+Burke | 2,736,032 € | Braunbär7 | Kein Ablaufdatum
 Obermair | 10,471,212 € | Braunbär7 | Kein Ablaufdatum
+Karazor | 9,172,309 € | Braunbär7 | Kein Ablaufdatum
 Becker | 11,877,295 € | Braunbär7 | Kein Ablaufdatum
 Agu | 2,820,751 € | CoachLeisi | Kein Ablaufdatum
 Olschowsky | 500,000 € | MirkoHengst | Kein Ablaufdatum
@@ -39,7 +41,7 @@ Adam | 2,217,528 € | Braunbär7 | Kein Ablaufdatum
 Tangvik | 3,359,420 € | Julian | Kein Ablaufdatum
 Siebeking | 500,000 € | Robinho | Kein Ablaufdatum
 Lemke | 1,084,470 € | Vanilleeis23 | Kein Ablaufdatum
-Goto | 4,389,502 € | CoachLeisi | Kein Ablaufdatum
+Goto | 4,389,502 € | Vanilleeis23 | Kein Ablaufdatum
 Mensah | 2,592,579 € | Braunbär7 | Kein Ablaufdatum
 Møller Wolfe | 5,954,278 € | Braunbär7 | Kein Ablaufdatum
 Leszczynski | 3,518,700 € | Braunbär7 | Kein Ablaufdatum
