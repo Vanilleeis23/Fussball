@@ -1,4 +1,3 @@
-Rots | 9,865,658 € | Market | 2027-01-01 23:18:09
 Köhn | 3,503,141 € | Market | 2027-01-02 00:59:35
 Uno | 6,016,568 € | Market | 2027-01-02 01:23:53
 Zentner | 12,818,404 € | Market | 2027-01-02 02:53:39
@@ -16,25 +15,34 @@ Kemlein | 2,828,292 € | Market | 2027-01-02 18:45:46
 Nmecha | 34,988,942 € | Market | 2027-01-02 20:43:02
 Schlager | 500,000 € | Market | 2027-01-02 21:04:03
 Millgramm | 500,000 € | Market | 2027-01-02 21:08:40
+Grüll | 22,418,886 € | Market | 2027-01-03 02:59:44
 Nicolas | 1,715,884 € | Market | 2027-01-03 03:38:31
 Røssing-Lelesiit | 4,742,455 € | Market | 2027-01-03 05:15:56
 Grifo | 9,216,790 € | Market | 2027-01-03 09:09:57
 Mane | 5,168,722 € | Market | 2027-01-03 14:16:57
+Ginter | 31,900,956 € | MirkoHengst | Kein Ablaufdatum
 Kohr | 3,541,615 € | Robinho | Kein Ablaufdatum
 Michel | 500,000 € | CoachLeisi | Kein Ablaufdatum
 Jatta | 500,000 € | CoachLeisi | Kein Ablaufdatum
 Burke | 2,736,032 € | Braunbär7 | Kein Ablaufdatum
 Obermair | 10,471,212 € | Braunbär7 | Kein Ablaufdatum
+Zagadou | 6,265,229 € | MirkoHengst | Kein Ablaufdatum
 Karazor | 9,172,309 € | Braunbär7 | Kein Ablaufdatum
+Skarke | 2,380,739 € | MirkoHengst | Kein Ablaufdatum
 Becker | 11,877,295 € | Braunbär7 | Kein Ablaufdatum
 Agu | 2,820,751 € | CoachLeisi | Kein Ablaufdatum
 Olschowsky | 500,000 € | MirkoHengst | Kein Ablaufdatum
 Vázquez | 3,070,521 € | Julian | Kein Ablaufdatum
+Seimen | 11,634,126 € | MirkoHengst | Kein Ablaufdatum
+Schnellbacher | 500,000 € | MirkoHengst | Kein Ablaufdatum
+Seiwald | 2,021,585 € | MirkoHengst | Kein Ablaufdatum
 Boniface | 2,482,821 € | Robinho | Kein Ablaufdatum
 Finkgräfe | 758,965 € | Robinho | Kein Ablaufdatum
+Aséko | 6,072,178 € | MirkoHengst | Kein Ablaufdatum
 Sauer | 1,895,559 € | Vanilleeis23 | Kein Ablaufdatum
 Krattenmacher | 6,682,903 € | Robinho | Kein Ablaufdatum
 Gendrey | 500,000 € | MirkoHengst | Kein Ablaufdatum
+Grønbæk | 16,040,732 € | MirkoHengst | Kein Ablaufdatum
 Musah | 500,000 € | Robinho | Kein Ablaufdatum
 Sebulonsen | 8,601,092 € | Braunbär7 | Kein Ablaufdatum
 Adam | 2,217,528 € | Braunbär7 | Kein Ablaufdatum
@@ -45,5 +53,6 @@ Goto | 4,389,502 € | Vanilleeis23 | Kein Ablaufdatum
 Mensah | 2,592,579 € | Braunbär7 | Kein Ablaufdatum
 Møller Wolfe | 5,954,278 € | Braunbär7 | Kein Ablaufdatum
 Leszczynski | 3,518,700 € | Braunbär7 | Kein Ablaufdatum
+Rots | 9,865,658 € | MirkoHengst | Kein Ablaufdatum
 Heskey | 500,000 € | MirkoHengst | Kein Ablaufdatum
 Imeri | 500,000 € | Braunbär7 | Kein Ablaufdatum
