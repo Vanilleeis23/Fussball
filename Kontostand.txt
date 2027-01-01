@@ -1,13 +1,13 @@
 Summen pro Nutzer (absteigend sortiert):
 
-Vanilleeis23 : 98.735.493 €
-Robinho : 85.853.957 €
-Joel : 81.320.153 €
-Julian : 79.015.021 €
-Timo Kramer  : 74.325.740 €
-MirkoHengst : 68.506.090 €
-Sascha187 : 62.012.129 €
-Vincent  : 49.902.465 €
-CoachLeisi : 49.386.018 €
-Braunbär7 : 39.833.381 €
-Philipp : 38.134.501 €
+Vanilleeis23 : 98.775.493 €
+Joel : 81.360.153 €
+Julian : 79.055.021 €
+Timo Kramer  : 74.365.740 €
+MirkoHengst : 68.546.090 €
+Robinho : 64.183.957 €
+Sascha187 : 62.052.129 €
+Vincent  : 49.942.465 €
+CoachLeisi : 49.426.018 €
+Braunbär7 : 39.873.381 €
+Philipp : 38.174.501 €
