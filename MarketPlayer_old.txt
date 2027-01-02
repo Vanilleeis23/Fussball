@@ -1,5 +1,3 @@
-Blaswich | 500,000 € | Market | 2027-01-02 07:25:12
-Avdullahu | 14,332,100 € | Market | 2027-01-02 08:05:55
 Nartey | 5,123,020 € | Market | 2027-01-02 08:55:34
 Karius | 17,672,611 € | Market | 2027-01-02 11:23:19
 Treu | 15,955,372 € | Market | 2027-01-02 11:47:34
@@ -19,6 +17,7 @@ Grifo | 9,216,790 € | Market | 2027-01-03 09:09:57
 Mane | 5,168,722 € | Market | 2027-01-03 14:16:57
 Leweling | 8,093,484 € | Market | 2027-01-03 23:20:25
 Mittelstädt | 35,021,689 € | Market | 2027-01-04 00:38:39
+Banzuzi | 15,165,423 € | Market | 2027-01-04 03:14:24
 Ginter | 31,900,956 € | MirkoHengst | Kein Ablaufdatum
 Kohr | 3,541,615 € | Robinho | Kein Ablaufdatum
 Michel | 500,000 € | CoachLeisi | Kein Ablaufdatum

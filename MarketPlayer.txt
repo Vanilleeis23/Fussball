@@ -1,7 +1,3 @@
-Nartey | 5,123,020 € | Market | 2027-01-02 08:55:34
-Karius | 17,672,611 € | Market | 2027-01-02 11:23:19
-Treu | 15,955,372 € | Market | 2027-01-02 11:47:34
-Konoplia | 500,000 € | Market | 2027-01-02 14:21:36
 Thielmann | 1,141,867 € | Market | 2027-01-02 14:44:55
 Bolin | 3,849,862 € | Market | 2027-01-02 16:31:05
 Hwang | 6,888,412 € | Market | 2027-01-02 18:42:34
@@ -10,14 +6,19 @@ Nmecha | 34,988,942 € | Market | 2027-01-02 20:43:02
 Schlager | 500,000 € | Market | 2027-01-02 21:04:03
 Millgramm | 500,000 € | Market | 2027-01-02 21:08:40
 Köbbing | 500,000 € | Market | 2027-01-03 00:46:55
+Hofmann | 828,683 € | Market | 2027-01-03 01:37:05
+Lidberg | 2,436,510 € | Market | 2027-01-03 02:07:16
 Grüll | 22,418,886 € | Market | 2027-01-03 02:59:44
 Nicolas | 1,715,884 € | Market | 2027-01-03 03:38:31
+Amaimouni | 500,000 € | Market | 2027-01-03 04:32:16
 Røssing-Lelesiit | 4,742,455 € | Market | 2027-01-03 05:15:56
 Grifo | 9,216,790 € | Market | 2027-01-03 09:09:57
+De Cat | 500,000 € | Market | 2027-01-03 12:28:29
 Mane | 5,168,722 € | Market | 2027-01-03 14:16:57
 Leweling | 8,093,484 € | Market | 2027-01-03 23:20:25
 Mittelstädt | 35,021,689 € | Market | 2027-01-04 00:38:39
 Banzuzi | 15,165,423 € | Market | 2027-01-04 03:14:24
+Quetant | 500,000 € | Market | 2027-01-04 04:21:43
 Ginter | 31,900,956 € | MirkoHengst | Kein Ablaufdatum
 Kohr | 3,541,615 € | Robinho | Kein Ablaufdatum
 Michel | 500,000 € | CoachLeisi | Kein Ablaufdatum
@@ -30,10 +31,12 @@ Skarke | 2,380,739 € | MirkoHengst | Kein Ablaufdatum
 Becker | 11,877,295 € | Braunbär7 | Kein Ablaufdatum
 Agu | 2,820,751 € | CoachLeisi | Kein Ablaufdatum
 Olschowsky | 500,000 € | MirkoHengst | Kein Ablaufdatum
+Königsdörffer | 6,004,676 € | Julian | Kein Ablaufdatum
 Vázquez | 3,070,521 € | Julian | Kein Ablaufdatum
 Seimen | 11,634,126 € | MirkoHengst | Kein Ablaufdatum
 Schnellbacher | 500,000 € | MirkoHengst | Kein Ablaufdatum
 Seiwald | 2,021,585 € | MirkoHengst | Kein Ablaufdatum
+Treu | 15,955,372 € | Vanilleeis23 | Kein Ablaufdatum
 Boniface | 2,482,821 € | Robinho | Kein Ablaufdatum
 Finkgräfe | 758,965 € | Robinho | Kein Ablaufdatum
 Aséko | 6,072,178 € | MirkoHengst | Kein Ablaufdatum
@@ -41,6 +44,7 @@ Sauer | 1,895,559 € | Vanilleeis23 | Kein Ablaufdatum
 Krattenmacher | 6,682,903 € | Robinho | Kein Ablaufdatum
 Gendrey | 500,000 € | MirkoHengst | Kein Ablaufdatum
 Grønbæk | 16,040,732 € | MirkoHengst | Kein Ablaufdatum
+Svensson | 18,098,541 € | Timo Kramer  | Kein Ablaufdatum
 Musah | 500,000 € | Robinho | Kein Ablaufdatum
 Sebulonsen | 8,601,092 € | Braunbär7 | Kein Ablaufdatum
 Adam | 2,217,528 € | Braunbär7 | Kein Ablaufdatum
@@ -49,6 +53,7 @@ Siebeking | 500,000 € | Robinho | Kein Ablaufdatum
 Lemke | 1,084,470 € | Vanilleeis23 | Kein Ablaufdatum
 Goto | 4,389,502 € | Vanilleeis23 | Kein Ablaufdatum
 Mensah | 2,592,579 € | Braunbär7 | Kein Ablaufdatum
+Okon-Engstler | 7,066,457 € | Sascha187 | Kein Ablaufdatum
 Møller Wolfe | 5,954,278 € | Braunbär7 | Kein Ablaufdatum
 Leszczynski | 3,518,700 € | Braunbär7 | Kein Ablaufdatum
 Rots | 9,865,658 € | MirkoHengst | Kein Ablaufdatum
